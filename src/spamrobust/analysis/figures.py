@@ -34,8 +34,7 @@ def _save(fig, name):
 
 
 def learning_curves(res: Results):
-    rows = [("clean", "Clean test F1"), ("char_avg", "Perturbed test F1\n(substitution + spaces)"),
-            ("typo", "Perturbed test F1\n(typos, unseen in training)")]
+    rows = [("clean", "Clean F1"), ("char_avg", "Sub + space F1"), ("typo", "Typo F1 (unseen)")]
     sizes = config.TRAIN_SIZES
     fig, axes = plt.subplots(len(rows), len(res.models), figsize=(1.75 * len(res.models), 4.1),
                              sharex=True, sharey="row", squeeze=False)
@@ -141,7 +140,9 @@ def severity(path=config.SEVERITY_CSV):
         ax.axvline(config.PERTURB_RATE, color="#bbbbbb", lw=0.8, ls=":")
         ax.set_title(NAMES[m], fontsize=10)
         ax.set_xlabel("fraction of words perturbed", fontsize=8)
-        ax.set_xticks([0] + config.SEVERITY_RATES)
+        ticks = [0] + config.SEVERITY_RATES
+        ax.set_xticks(ticks)
+        ax.set_xticklabels([f"{t:g}" for t in ticks])
         ax.tick_params(labelsize=8)
         _style(ax)
     axes[0, 0].set_ylabel("Spam F1 (100% train data)", fontsize=9)

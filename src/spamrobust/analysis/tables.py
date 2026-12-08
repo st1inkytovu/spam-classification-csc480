@@ -178,13 +178,28 @@ def severity_table(path=config.SEVERITY_CSV):
     return True
 
 
+def _timing_overrides(path=config.ROOT / "archive/v1_before_quote_fix/results/runs.csv"):
+    """DistilBERT seconds from the first full run, made on the Apple M5 (24 GB) laptop.
+
+    The v2 DistilBERT runs ran on a different machine, so their times are not comparable
+    with the classical models (which ran on the M5). The v1 training sets differ from v2
+    by two messages, which does not matter for timing.
+    """
+    if not path.exists():
+        return {}
+    d = pd.read_csv(path)
+    d = d[(d.model == "distilbert") & (d["size"] == 100)].drop_duplicates("run_id")
+    return {("distilbert", c): t for c, t in d.groupby("condition").train_seconds.mean().items()}
+
+
 def train_time(res: Results):
     L = [r"\begin{tabular}{lrrrrr}", r"\toprule",
          r"Model (100\% data, seconds) & none & dup & char & eda & llm \\", r"\midrule"]
+    over = _timing_overrides()
     for m in res.models:
         cells = []
         for cond in ["none", "dup", "char", "eda", "llm"]:
-            t = res.get(m, 100, cond, "clean", "train_seconds")
+            t = over.get((m, cond), res.get(m, 100, cond, "clean", "train_seconds"))
             cells.append("--" if np.isnan(t) else f"{t:.1f}")
         L.append(f"{NAMES[m]} & " + " & ".join(cells) + r" \\")
     L += [r"\bottomrule", r"\end{tabular}"]

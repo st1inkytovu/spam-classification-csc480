@@ -16,7 +16,7 @@ make setup     # venv + pinned dependencies + editable install + WordNet
 make verify    # data checksums and leakage checks: must print OK
 make test      # 68 unit and regression tests
 make all-classical   # re-runs every classical experiment and the analysis (~5 min, CPU)
-make distilbert      # DistilBERT runs (GPU: CUDA or Apple MPS; ~2 h on an M3 Ultra)
+make distilbert      # DistilBERT runs (GPU: CUDA or Apple MPS; ~2 h on an Apple M5 laptop with 24 GB)
 make analyze      # regenerates results/*.csv, figures/ and the report tables
 ```
 
@@ -83,7 +83,7 @@ Classical models are deterministic. DistilBERT runs on MPS are not bit-reproduci
 - Classical results reproduce exactly. `tests/test_regression.py` re-trains three configurations and compares
   them prediction by prediction.
 - DistilBERT on Apple MPS is not deterministic, so re-runs will differ slightly. Hansen's Colab (CUDA) run of
-  the same configuration scored clean F1 0.957; our three MPS seeds (v2, M3 Ultra) scored 0.950-0.961. This is why every
+  the same configuration scored clean F1 0.957; our three MPS seeds (v2) scored 0.950-0.961. This is why every
   DistilBERT condition uses 3 seeds.
 - The LLM pool in `data/llm/raw/` was produced by Claude Sonnet 5.5 with the prompts in `data/llm/PROMPTS.md`.
   Regenerating it produces different text; the cleaning step is deterministic.
