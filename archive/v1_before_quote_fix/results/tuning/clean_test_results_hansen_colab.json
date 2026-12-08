@@ -1,0 +1,53 @@
+{
+  "best_settings": {
+    "logreg": {
+      "C": 1000
+    },
+    "svm": {
+      "C": 1000
+    },
+    "distilbert": {
+      "lr": 2e-05,
+      "epochs": 2,
+      "batch_size": 16
+    }
+  },
+  "results": {
+    "logreg": {
+      "spam_precision": 0.9302325581395349,
+      "spam_recall": 0.916030534351145,
+      "spam_f1": 0.9230769230769231,
+      "false_positive_rate": 0.009966777408637873,
+      "accuracy": 0.9806576402321083,
+      "tp": 120,
+      "fp": 9,
+      "fn": 11,
+      "tn": 894,
+      "train_seconds": 0.66
+    },
+    "svm": {
+      "spam_precision": 0.968,
+      "spam_recall": 0.9236641221374046,
+      "spam_f1": 0.9453125,
+      "false_positive_rate": 0.004429678848283499,
+      "accuracy": 0.9864603481624759,
+      "tp": 121,
+      "fp": 4,
+      "fn": 10,
+      "tn": 899,
+      "train_seconds": 1.25
+    },
+    "distilbert": {
+      "spam_precision": 0.9838709677419355,
+      "spam_recall": 0.9312977099236641,
+      "spam_f1": 0.9568627450980393,
+      "false_positive_rate": 0.0022148394241417496,
+      "accuracy": 0.9893617021276596,
+      "tp": 122,
+      "fp": 2,
+      "fn": 9,
+      "tn": 901,
+      "train_seconds": 76.3
+    }
+  }
+}

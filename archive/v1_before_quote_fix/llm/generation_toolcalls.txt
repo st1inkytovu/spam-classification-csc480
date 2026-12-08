@@ -1,0 +1,18 @@
+Tool calls made by the four LLM generation jobs (extracted from their session transcripts, 2026-12-06).
+Each line: job, tool name, first 160 characters of the input. No job read any file under splits/ or the raw corpus:
+  spam_A: references to test.csv=0, val.csv=0, splits/train=0, SMSSpamCollection=0
+  ham_B: references to test.csv=0, val.csv=0, splits/train=0, SMSSpamCollection=0
+  ham_C: references to test.csv=0, val.csv=0, splits/train=0, SMSSpamCollection=0
+  ham_D: references to test.csv=0, val.csv=0, splits/train=0, SMSSpamCollection=0
+
+spam_A  "name":"Bash","input":{"command":"mkdir -p /Users/bilal/Downloads/CSC580/Project/finalProject/llm_data/raw && cd <scratch>
+spam_A  "name":"Bash","input":{"command":"mkdir -p /Users/bilal/Downloads/CSC580/Project/finalProject/llm_data/raw && python3 - <<'EOF'\nimport json\nT='''WINNER!! Your mobile number has been
+spam_A  "name":"Bash","input":{"command":"python3 - <<'EOF'\nimport json\nT='''Your lucky number 77 has won a 900 pound shopping spree! Call 09062110022 to claim. Valid till 8pm. 1.50/min\nGe
+ham_B  "name":"Bash","input":{"command":"mkdir -p /Users/bilal/Downloads/CSC580/Project/finalProject/llm_data/raw && cat > <scratch>
+ham_B  "name":"Bash","input":{"command":"S=<scratch> mkdir -p $S /Users/bilal/Downloads/C
+ham_B  "name":"Bash","input":{"command":"S=<scratch> cat >> $S/b.txt <<'EOF'\nOk thx\nHah
+ham_C  "name":"Write","input":{"file_path":"/Users/bilal/Downloads/CSC580/Project/finalProject/llm_data/raw/ham_C.jsonl","content":"{\"text\": \"ok see u at 6\", \"label\": \"ham\"
+ham_C  "name":"Bash","input":{"command":"cd /Users/bilal/Downloads/CSC580/Project/finalProject/llm_data/raw; python3 -I -c \"\nimport json\nl=[json.loads(x)['text'] for x in open('ham_C.json
+ham_C  "name":"Bash","input":{"command":"cd /Users/bilal/Downloads/CSC580/Project/finalProject/llm_data/raw; python3 -I - <<'E'\nimport json\nnew=\"\"\"Can u grab my jacket from the hall, it
+ham_D  "name":"Bash","input":{"command":"mkdir -p /Users/bilal/Downloads/CSC580/Project/finalProject/llm_data/raw; cat > <scratch>
+ham_D  "name":"Bash","input":{"command":"cd <scratch> > h2.txt <<'EOF'\nCan you ask A

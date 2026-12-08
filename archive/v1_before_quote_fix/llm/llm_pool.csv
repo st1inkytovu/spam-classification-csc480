@@ -1,0 +1,1329 @@
+label,text,y,source,max_sim_real
+ham,Where r u?,0,ham_B.jsonl,0.3884900063528712
+ham,k see u there,0,ham_B.jsonl,0.5026373441833191
+ham,Haha nice one,0,ham_B.jsonl,0.40306660635002356
+ham,On my way,0,ham_B.jsonl,0.709255421899602
+ham,Wait for me lah,0,ham_B.jsonl,0.3747095870348487
+ham,Be there in 5,0,ham_B.jsonl,0.46235227771504794
+ham,Cool cool,0,ham_B.jsonl,0.4355676008011124
+ham,Same here,0,ham_B.jsonl,0.5256876493682007
+ham,Lol stop it,0,ham_B.jsonl,0.3200222008640453
+ham,Yeah sure,0,ham_B.jsonl,0.6646893448548451
+ham,Nope not yet,0,ham_B.jsonl,0.4129301070798496
+ham,Maybe later,0,ham_B.jsonl,0.4876361679414027
+ham,Alright then,0,ham_B.jsonl,0.5362923558262129
+ham,Good morning babe,0,ham_B.jsonl,0.5373271982346022
+ham,"Night night, sleep well",0,ham_B.jsonl,0.6359735499839928
+ham,Miss u already,0,ham_B.jsonl,0.5013215363762704
+ham,Love u loads,0,ham_B.jsonl,0.4872521719155132
+ham,Thanks lor,0,ham_B.jsonl,0.4740905454616194
+ham,Coming now,0,ham_B.jsonl,0.5578901667968704
+ham,Where got,0,ham_B.jsonl,0.5228565691090641
+ham,Really ah?,0,ham_B.jsonl,0.5245663601754429
+ham,Ok den,0,ham_B.jsonl,0.6295105141380437
+ham,Ya i know,0,ham_B.jsonl,0.38855034432780433
+ham,U up?,0,ham_B.jsonl,0.5424695157262186
+ham,Sorry late,0,ham_B.jsonl,0.5422918670337962
+ham,Wat time ah,0,ham_B.jsonl,0.48488113055184034
+ham,Ok la ok la,0,ham_B.jsonl,0.6529822401169524
+ham,Seriously??,0,ham_B.jsonl,0.5405538429122433
+ham,Haha u wish,0,ham_B.jsonl,0.42587898732807694
+ham,Hold on a sec,0,ham_B.jsonl,0.3925416707811884
+ham,See u 2moro,0,ham_B.jsonl,0.5250939674970272
+ham,Cant wait,0,ham_B.jsonl,0.495661981472576
+ham,Aww thanks hun,0,ham_B.jsonl,0.29272681263116107
+ham,Nvm then,0,ham_B.jsonl,0.6922524018323897
+ham,Got it,0,ham_B.jsonl,0.6588739391621148
+ham,Sure thing,0,ham_B.jsonl,0.4304513284569915
+ham,Of course lah,0,ham_B.jsonl,0.40144619311067614
+ham,Cmon hurry up,0,ham_B.jsonl,0.4541225354096519
+ham,Dont forget ur keys,0,ham_B.jsonl,0.4303803557106694
+ham,Ur so silly,0,ham_B.jsonl,0.2557589143240589
+ham,I'm outside,0,ham_B.jsonl,0.6069142678445366
+ham,Wheres everyone,0,ham_B.jsonl,0.40824854404736727
+ham,Already here,0,ham_B.jsonl,0.540954358078986
+ham,Lunch?,0,ham_B.jsonl,0.6838320430437816
+ham,Dinner at 8?,0,ham_B.jsonl,0.342269008221609
+ham,Hee ok,0,ham_B.jsonl,0.6036936530098084
+ham,Tmr can?,0,ham_B.jsonl,0.358554288853256
+ham,Is it raining there,0,ham_B.jsonl,0.5292492326322523
+ham,Pls reply me,0,ham_B.jsonl,0.3677265168701679
+ham,Brb,0,ham_B.jsonl,0.198840272203949
+ham,Good luck 2day,0,ham_B.jsonl,0.30253027079223804
+ham,"Hey, are you free tonight? Fancy grabbing a curry after work",0,ham_B.jsonl,0.3016778058592093
+ham,"Just reached the mrt station, which exit r u at",0,ham_B.jsonl,0.3109435181200547
+ham,"Omg i cant believe u said that in front of everyone, im dying",0,ham_B.jsonl,0.297773856597515
+ham,"I miss you so much, cant wait till friday when i see you again",0,ham_B.jsonl,0.3485806120888327
+ham,"Dont be late again lor, last time we waited 40 min for u",0,ham_B.jsonl,0.31612584683215866
+ham,Want to catch a movie this weekend? I heard the new one is quite good,0,ham_B.jsonl,0.4071377022100141
+ham,"Im at the canteen already, got a seat near the drinks stall",0,ham_B.jsonl,0.3242133185764235
+ham,"Lol u look like a drowned rat in that photo, send me more",0,ham_B.jsonl,0.2611630581210296
+ham,Can u pick up some milk on ur way home? We ran out this morning,0,ham_B.jsonl,0.36066441204845456
+ham,"Just woke up, head still spinning from last night haha",0,ham_B.jsonl,0.22899679742982268
+ham,Hey wat u doing later? Thinking of going for supper at the mamak,0,ham_B.jsonl,0.3606139043783749
+ham,"Aiyo my phone almost out of battery, will text u when i reach",0,ham_B.jsonl,0.339151324321898
+ham,"Thanks for dinner yesterday, it was really nice. Next one's on me",0,ham_B.jsonl,0.33572446603193545
+ham,"Im so bored in this lecture, entertain me pls",0,ham_B.jsonl,0.31937785220780224
+ham,Are u still coming or should i go ahead without u,0,ham_B.jsonl,0.4112482133260439
+ham,"Just got ur message, sorry my phone was on silent",0,ham_B.jsonl,0.421232280016573
+ham,"Gonna be about 20 mins late, start eating without me",0,ham_B.jsonl,0.39270707163602514
+ham,You coming to the party on saturday? Everyone's asking about u,0,ham_B.jsonl,0.3504677216441873
+ham,"Haha ur such a nerd, who studies on a friday night",0,ham_B.jsonl,0.27798415657472864
+ham,"Hope ur day is going well, thinking of u xx",0,ham_B.jsonl,0.373975988111498
+ham,"Ok i'll meet u at the bus stop at 7, dont forget to bring ur umbrella",0,ham_B.jsonl,0.34080145810603896
+ham,Wat u want for ur birthday? Give me some ideas la,0,ham_B.jsonl,0.5648741846223839
+ham,"I told u already, the exam is on tuesday not wednesday",0,ham_B.jsonl,0.6066494997336639
+ham,"Pls dont be mad at me, i really didnt mean it like that",0,ham_B.jsonl,0.3236924701682734
+ham,Eh u free to help me move my stuff on sunday? Will belanja u lunch,0,ham_B.jsonl,0.30007198618286873
+ham,"Goodnight my love, dream of me and ill see you in the morning",0,ham_B.jsonl,0.3435526320407863
+ham,"Happy birthday!! Hope u have a great one, let's celebrate soon",0,ham_B.jsonl,0.4452268184657576
+ham,Hows ur mum doing now? Hope she feels better soon,0,ham_B.jsonl,0.36685981684037533
+ham,"Just finished work, so tired. Gonna have a bath and sleep early",0,ham_B.jsonl,0.3692080765175924
+ham,Oi where u go? I look for u everywhere cannot find,0,ham_B.jsonl,0.33253482884019847
+ham,Can i borrow ur notes for tmr's test? I'll return them after class,0,ham_B.jsonl,0.2723188724552169
+ham,"Ur cat is so cute, i want to steal her and bring her home",0,ham_B.jsonl,0.26243503550435077
+ham,"Car park is full, im circling around, give me ten more mins",0,ham_B.jsonl,0.2978117324178545
+ham,"I got us a table by the window, come over when u reach",0,ham_B.jsonl,0.30742066524525247
+ham,"Dont work too hard ok, remember to eat something",0,ham_B.jsonl,0.433798109333964
+ham,"Lol i just saw ur ex at the mall, awkward much",0,ham_B.jsonl,0.26485555135723615
+ham,We should totally go on a road trip over the break,0,ham_B.jsonl,0.3298192846339672
+ham,"Tell ur sister i said hi, and thanks for the cake",0,ham_B.jsonl,0.329222280044821
+ham,"Aww that's so sweet of u, u really made my day",0,ham_B.jsonl,0.31172618720804934
+ham,"I'm so nervous about the interview tomorrow, wish me luck",0,ham_B.jsonl,0.31154194232390214
+ham,"Reached home safe, thanks for sending me back",0,ham_B.jsonl,0.38707897403590014
+ham,What time does ur class end? Maybe we can get coffee after,0,ham_B.jsonl,0.29495199414325873
+ham,"Pls remember to call ur grandma today, she misses u",0,ham_B.jsonl,0.38575028892336866
+ham,"The bus never came so im walking, see u in half an hour",0,ham_B.jsonl,0.512413149107997
+ham,Shall we study together at the library tmr morning?,0,ham_B.jsonl,0.44445181151061897
+ham,"You left ur jacket at my place, want me to bring it over",0,ham_B.jsonl,0.3107573428521938
+ham,"Haha no way, u did not just fall into the pond",0,ham_B.jsonl,0.36346530726492077
+ham,Got any plans for new year? Some of us are going to the beach,0,ham_B.jsonl,0.38946772064623
+ham,"Ok fine u win, i'll pay for the movie this time",0,ham_B.jsonl,0.3430143600173176
+ham,"Just saw ur text, give me a call when ur free",0,ham_B.jsonl,0.3403125263764476
+ham,"I dont feel like going out tonight, can we just stay in and watch something",0,ham_B.jsonl,0.34928482554512164
+ham,"My friend is coming along too, hope that's ok with u",0,ham_B.jsonl,0.29771189927628317
+ham,"U better not be sleeping, we're meeting in 10",0,ham_B.jsonl,0.39847576383188493
+ham,"Ya i also tired, mon always like that one",0,ham_B.jsonl,0.4043536666185878
+ham,"Omg guess who i bumped into at the market, ur old teacher",0,ham_B.jsonl,0.26882963097276424
+ham,"Wait there, i'm coming to fetch u now",0,ham_B.jsonl,0.49827216970685057
+ham,"Sorry babe, work ran late again, rain check on dinner?",0,ham_B.jsonl,0.32712053470735963
+ham,"Haha ok i believe u, but i still want proof",0,ham_B.jsonl,0.3339618424633358
+ham,"See u at the gate at 6pm sharp, no more excuses",0,ham_B.jsonl,0.266782480508316
+ham,Did u eat already? I can bring u something from the shop,0,ham_B.jsonl,0.41409933700946533
+ham,"Just thought i'd say hi, havent heard from u in ages",0,ham_B.jsonl,0.335730369063848
+ham,"Okay lah i'll try my best to come, cant promise tho",0,ham_B.jsonl,0.3070434505309794
+ham,"You always know how to cheer me up, thank you",0,ham_B.jsonl,0.39306117699689025
+ham,"I think i left my wallet in ur car, can u check",0,ham_B.jsonl,0.33892580016756985
+ham,"Dont tease me about the haircut, i already regret it",0,ham_B.jsonl,0.29878390038525005
+ham,"Hey stranger, long time no see, we should catch up soon",0,ham_B.jsonl,0.3634733669578932
+ham,Any idea where the tutorial room is? I'm totally lost,0,ham_B.jsonl,0.32302539735514263
+ham,"Pls save me a seat, i'm running a bit late",0,ham_B.jsonl,0.29700734053928357
+ham,Is tonight still on? Let me know so i can tell the others,0,ham_B.jsonl,0.4069566662230021
+ham,"I swear i'm not ignoring u, just super busy with assignments",0,ham_B.jsonl,0.32199375662483004
+ham,"U sleeping already? Ok then, talk tmr",0,ham_B.jsonl,0.36738840742432616
+ham,"Haha i saw ur status, who is that guy lah",0,ham_B.jsonl,0.25138798529396095
+ham,"It's freezing here, wish u were here to keep me warm",0,ham_B.jsonl,0.38843489968215883
+ham,Wanna split a pizza later? I'm starving,0,ham_B.jsonl,0.44556434385596055
+ham,"Thank god its friday, im so ready for the weekend",0,ham_B.jsonl,0.328236082581133
+ham,"Hey u, just wanted to say i'm proud of u for today",0,ham_B.jsonl,0.28304855978303184
+ham,"Pls bring ur charger, mine spoiled again",0,ham_B.jsonl,0.32554273652126536
+ham,"My bus is stuck in traffic, will be late for sure",0,ham_B.jsonl,0.24251835641356764
+ham,"Eh dont say i never invite u, we having barbecue sat night",0,ham_B.jsonl,0.27675845626968437
+ham,"Ok i'm downstairs, come down when ready",0,ham_B.jsonl,0.35354541602905437
+ham,"You should have seen his face when she walked in, so funny",0,ham_B.jsonl,0.3275437262084106
+ham,Can u call me when u reach? I worry if u dont text,0,ham_B.jsonl,0.3744174360558816
+ham,"Sorry for being grumpy earlier, i was just hungry haha",0,ham_B.jsonl,0.3086833529008973
+ham,Heyy what time u coming over? Mum is making dinner for us,0,ham_B.jsonl,0.5052456798672589
+ham,"Tonight is perfect, i'll bring snacks and u pick the movie",0,ham_B.jsonl,0.33011928900750953
+ham,"Haha dont lie, u cried at the ending too",0,ham_B.jsonl,0.38584710902110014
+ham,"Cant believe its been a year already, love u so much",0,ham_B.jsonl,0.38082724453317013
+ham,"Let's go shopping on saturday, i need new shoes",0,ham_B.jsonl,0.3275188319316113
+ham,Hey can u let me in? I forgot my key again,0,ham_B.jsonl,0.34206226059701295
+ham,Need a lift to the airport tomorrow? I can drive u,0,ham_B.jsonl,0.3557894660696336
+ham,"Ur right, i should've listened to u earlier",0,ham_B.jsonl,0.3324926686987231
+ham,"Went to the gym today for the first time in forever, i'm dying",0,ham_B.jsonl,0.38890640213459965
+ham,Where did u park? I'm at level 3 and cant find u,0,ham_B.jsonl,0.2178036805241075
+ham,Pls tell me u saved some cake for me,0,ham_B.jsonl,0.2993025526061898
+ham,U owe me a drink after what happened today,0,ham_B.jsonl,0.4414024499521331
+ham,Hey do u still have that book i lent u last month?,0,ham_B.jsonl,0.29556188955126833
+ham,"Me too, i keep checking my phone hoping its u",0,ham_B.jsonl,0.39842369566688346
+ham,"Tmr morning i'm gonna sleep till noon, dont call me",0,ham_B.jsonl,0.32752837633525184
+ham,"I'll be home around 9, dont wait up for me",0,ham_B.jsonl,0.3915114878345772
+ham,Haha that's the funniest thing i heard all week,0,ham_B.jsonl,0.34366978205317694
+ham,"Don't worry about it, we'll sort it out tomorrow",0,ham_B.jsonl,0.35228909488947335
+ham,"Hey buddy, wanna play some football after school?",0,ham_B.jsonl,0.3188250245515022
+ham,How was ur date? Spill everything,0,ham_B.jsonl,0.40103962708519014
+ham,"It's ok babe, everyone makes mistakes, chin up",0,ham_B.jsonl,0.25481179970856754
+ham,"Just ordered ur favourite noodles, they'll be here in 15 mins",0,ham_B.jsonl,0.23559174248729245
+ham,"Okay i'll tell him u said sorry, but he might still be angry",0,ham_B.jsonl,0.4736470095518945
+ham,"So sleepy, can i just skip class today?",0,ham_B.jsonl,0.3122338652545916
+ham,"Thanks for lending me ur umbrella, saved me from the rain",0,ham_B.jsonl,0.26159611440139297
+ham,"Our table is under the big tree, u cant miss it",0,ham_B.jsonl,0.2473026823402467
+ham,"I'm at the lift lobby, which floor is ur room",0,ham_B.jsonl,0.38905178415084324
+ham,"Oh i see, so that's why u were acting weird",0,ham_B.jsonl,0.3138572488655036
+ham,Wanna come over and play some video games tonight?,0,ham_B.jsonl,0.37059413960751636
+ham,"Dont go too crazy at the party, remember u have work early",0,ham_B.jsonl,0.34403483427756915
+ham,U coming for the group dinner or not? Need to book table,0,ham_B.jsonl,0.4347814677445974
+ham,Hahaha i cant stop laughing at that video u sent,0,ham_B.jsonl,0.37241429751502375
+ham,"Miss ur cooking so much, mum's food not as nice",0,ham_B.jsonl,0.33831659090907457
+ham,Take care on ur trip and send me a pic when u land,0,ham_B.jsonl,0.4555131586540281
+ham,"Why u never reply my message, so rude",0,ham_B.jsonl,0.31193589507466596
+ham,"Really sorry i forgot ur birthday, let me make it up to u",0,ham_B.jsonl,0.4049520278969721
+ham,"Just left, should reach in about fifteen minutes",0,ham_B.jsonl,0.4274966257448197
+ham,"Wah the queue here is damn long, still want to wait?",0,ham_B.jsonl,0.2953983944049128
+ham,"Guess what, i passed my driving test today!",0,ham_B.jsonl,0.3347826329320097
+ham,Hey u free for a quick call? Got something to tell u,0,ham_B.jsonl,0.35223416076629477
+ham,"I'll text u when the lecture is over, now cannot talk",0,ham_B.jsonl,0.4815009314236057
+ham,"Your turn to buy the drinks, i got the last round",0,ham_B.jsonl,0.2491697383034821
+ham,"Pls dont tell anyone yet, i want to surprise her",0,ham_B.jsonl,0.3535844300869353
+ham,"Thinking of you today, hope work isnt too stressful",0,ham_B.jsonl,0.4985476617031307
+ham,"Hello hello, anyone alive? Everyone's gone quiet in this chat",0,ham_B.jsonl,0.2843383088345808
+ham,"Lol my dad just tried to use emoji, it was a disaster",0,ham_B.jsonl,0.2596448587583556
+ham,Haha okay fine we go ur choice for dinner then,0,ham_B.jsonl,0.32432654886266027
+ham,"Come lah, dont be so boring, just come for one hour",0,ham_B.jsonl,0.36873866731427835
+ham,"I'm at the corner shop, need anything?",0,ham_B.jsonl,0.4304477201273437
+ham,Can we move our meeting to 4? Something came up,0,ham_B.jsonl,0.3381832524295177
+ham,"I love how u laugh at ur own jokes, so cute",0,ham_B.jsonl,0.29748266546409996
+ham,"Whatever u decide is fine with me, really",0,ham_B.jsonl,0.3315663706672777
+ham,The movie starts at 7.30 so we should meet at 7 for tickets,0,ham_B.jsonl,0.3392757204031398
+ham,"Aww poor baby, drink lots of water and rest ok",0,ham_B.jsonl,0.2188364179836262
+ham,"Sorry i fell asleep on u last night, long day",0,ham_B.jsonl,0.33875225393512265
+ham,"Hey i got us tickets to the concert, surprise!",0,ham_B.jsonl,0.42484960937707705
+ham,I'll ask my roommate if u can crash at our place,0,ham_B.jsonl,0.5178804539433713
+ham,Wat time got to wake up tmr? Cannot be late again,0,ham_B.jsonl,0.3854849775470686
+ham,"Heyy long day, wanna just chill at mine tonight",0,ham_B.jsonl,0.27690506858657926
+ham,"Hows the new flat? Send pics, i wanna see",0,ham_B.jsonl,0.29237446142657675
+ham,Dont forget we have lunch with ur parents on sunday,0,ham_B.jsonl,0.39031797440099325
+ham,"Just saw the cutest puppy at the park, thought of u",0,ham_B.jsonl,0.3012193221187176
+ham,"Its ok, no rush, take ur time",0,ham_B.jsonl,0.43988820338947726
+ham,"Hurry up la, the food is getting cold",0,ham_B.jsonl,0.39039871616567257
+ham,So where we eating? I'm fine with anything,0,ham_B.jsonl,0.44657428402192595
+ham,"Hi darling, just landed, will call u in a bit",0,ham_B.jsonl,0.2959324197479145
+ham,"We're all waiting at the cafe, where are u hiding",0,ham_B.jsonl,0.3905389642219314
+ham,"Gee thanks for ditching me, great friend u are",0,ham_B.jsonl,0.3351385745925396
+ham,"I'll bring the drinks and u bring the snacks, deal?",0,ham_B.jsonl,0.3262728359598632
+ham,"U must come visit me, my place is really nice now",0,ham_B.jsonl,0.30806083511918747
+ham,"Argh my laptop crashed and i lost everything, kill me now",0,ham_B.jsonl,0.28749410204086806
+ham,"Eh the teacher just gave us extra homework, so unfair",0,ham_B.jsonl,0.2091881178387319
+ham,Do u want me to save u a plate? Everyone is eating already,0,ham_B.jsonl,0.31331511067456563
+ham,"Good luck for the match tonight, go score some goals",0,ham_B.jsonl,0.2883926931632951
+ham,"Just reached the cinema, im the one in the red shirt",0,ham_B.jsonl,0.31299638884973635
+ham,Hows ur day so far? Mine is so slow,0,ham_B.jsonl,0.31994860766662697
+ham,"It was nice seeing u today, we should do it more often",0,ham_B.jsonl,0.4117324478476256
+ham,"Hehe i hid ur phone, come find it",0,ham_B.jsonl,0.31237424009539216
+ham,Can u hear me? The line is very bad here,0,ham_B.jsonl,0.430705689340029
+ham,Tmr after class let's go try the new bubble tea shop,0,ham_B.jsonl,0.2632495348107733
+ham,"Arrgh stuck in lift, send help, haha jk it's moving again",0,ham_B.jsonl,0.24689957766276877
+ham,"I just want to sleep for a week, so tired of everything",0,ham_B.jsonl,0.37040728995414124
+ham,"Come join us, we are at the back table near the toilet",0,ham_B.jsonl,0.2529928811006411
+ham,"Ok no problem, i'll cover for u if the boss asks",0,ham_B.jsonl,0.3770653344370643
+ham,"You promised u would come, dont chicken out now",0,ham_B.jsonl,0.369345414644647
+ham,"Pls pass this to ur brother, he left it at my house",0,ham_B.jsonl,0.2836540759307757
+ham,"That was a fun night, thank u for inviting me",0,ham_B.jsonl,0.3683118119913293
+ham,"Ugh monday again, i need more coffee and more weekend",0,ham_B.jsonl,0.2641486368425253
+ham,Do u have any spare change for the bus? I'll pay u back,0,ham_B.jsonl,0.3128815017542977
+ham,"Whoa when did u get so tall, last time i saw u was small kid",0,ham_B.jsonl,0.27860782035012294
+ham,Heyy just checking u're still alive after yesterday haha,0,ham_B.jsonl,0.3202606827291515
+ham,"I booked the table for four, 7pm, ok?",0,ham_B.jsonl,0.3735170446378596
+ham,Eh i think i saw u at the bus interchange just now,0,ham_B.jsonl,0.255554382127544
+ham,"No la, i'm not angry, just a little disappointed",0,ham_B.jsonl,0.3163522821406961
+ham,"Let me know when u wake up, we can go for brunch",0,ham_B.jsonl,0.3297998583973221
+ham,"Wow the sunset is so nice today, look outside",0,ham_B.jsonl,0.3419195659375683
+ham,"Don't stay up too late studying, ur health is more important",0,ham_B.jsonl,0.32208334672621425
+ham,"Dad says we can use the car on saturday, so where we going",0,ham_B.jsonl,0.311347943272343
+ham,"I can't find the restaurant, is it next to the bank?",0,ham_B.jsonl,0.39572752292622937
+ham,"Really? That's awesome, so happy for u!",0,ham_B.jsonl,0.42190296785607556
+ham,Do u miss me? Cos i miss u like crazy,0,ham_B.jsonl,0.33118075138825676
+ham,"Sigh, another boring family dinner, save me",0,ham_B.jsonl,0.33088716758425224
+ham,"I made a mistake and sent that to the wrong person, so embarrassed",0,ham_B.jsonl,0.31849271884447716
+ham,"Ur turn to wash the dishes, i cooked remember",0,ham_B.jsonl,0.37913827413986667
+ham,You free next week? My cousin is visiting and wants to meet u,0,ham_B.jsonl,0.31689883724827056
+ham,"We can share a taxi if u want, save some money",0,ham_B.jsonl,0.2594049005222273
+ham,"Eh jom makan, i'm craving chicken rice so bad",0,ham_B.jsonl,0.2648462650399621
+ham,"Got ur parcel today, thank u so much, you shouldn't have",0,ham_B.jsonl,0.2876002295297248
+ham,"Hey just landed in london, so cold here! Speak soon",0,ham_B.jsonl,0.2560844205363723
+ham,"Come over after work, i'll cook pasta for us",0,ham_B.jsonl,0.3090949809877544
+ham,"Please text me once u reach, i won't sleep till then",0,ham_B.jsonl,0.3620986563455416
+ham,"I was just joking, dont take it so seriously silly",0,ham_B.jsonl,0.6260358045254073
+ham,"Missing u big time, 3 more days and i'm home",0,ham_B.jsonl,0.36755467993966623
+ham,"Woah that sounds crazy, tell me more later",0,ham_B.jsonl,0.39562506012583415
+ham,"I thought u said u were done with him, wat happened",0,ham_B.jsonl,0.3472104283554898
+ham,Ur laugh is the best thing about my day,0,ham_B.jsonl,0.33969543107045413
+ham,Wanna walk to school together tmr? I'll wait at ur gate,0,ham_B.jsonl,0.3040855102923128
+ham,"I forgot to tell u, the plan changed, we meet at the mall instead",0,ham_B.jsonl,0.2587076885363421
+ham,Let me know if u need anything from the supermarket,0,ham_B.jsonl,0.3366186848010863
+ham,"Dun worry la, everything will be fine, i promise",0,ham_B.jsonl,0.38170889481362713
+ham,"Dont say i never warn u, the boss is looking for u",0,ham_B.jsonl,0.2917075256868549
+ham,"Pls dont let me oversleep tmr, call me at 7",0,ham_B.jsonl,0.26086802644316115
+ham,"Had such a good time at ur place, ur mum is so nice",0,ham_B.jsonl,0.2775706851358261
+ham,Where r u guys? The show is starting soon,0,ham_B.jsonl,0.27231143391061474
+ham,"Hahaha no way, that's so random",0,ham_B.jsonl,0.37574735331693665
+ham,"Everyone is asking if ur coming, what should i say",0,ham_B.jsonl,0.33545503491113937
+ham,"I'm super hungry, can we eat first before shopping",0,ham_B.jsonl,0.3608870580733562
+ham,Why u so quiet today? Something wrong?,0,ham_B.jsonl,0.3992639053113733
+ham,Just a reminder that the group project is due on thursday,0,ham_B.jsonl,0.38418841708733
+ham,"Hey beautiful, how was ur day?",0,ham_B.jsonl,0.449000350671247
+ham,I'll be your dance partner if u still need one lol,0,ham_B.jsonl,0.2924949670869677
+ham,"Got a headache, gonna lie down for a bit, text u later",0,ham_B.jsonl,0.2815102681351527
+ham,"Great, see u then and don't be late, i mean it",0,ham_B.jsonl,0.34187927052275696
+ham,"Happy anniversary my love, thank you for everything",0,ham_B.jsonl,0.3658657650370103
+ham,"Wassup man, long time, wanna hang out this weekend?",0,ham_B.jsonl,0.318760424684754
+ham,"We reach already, where do we find u",0,ham_B.jsonl,0.46595245875098884
+ham,"My battery is dying, will charge at the cafe and message u again",0,ham_B.jsonl,0.3394738792872849
+ham,"Dinner was awesome, thank u for treating",0,ham_B.jsonl,0.4526533592123029
+ham,"Pls take a pic of the whiteboard, i missed the class",0,ham_B.jsonl,0.2755392499131612
+ham,"Told u it would rain, now we are stuck here",0,ham_B.jsonl,0.30365457485617137
+ham,"Ur such a good friend, i don't know what i'd do without u",0,ham_B.jsonl,0.2798154575206503
+ham,"Hold my seat, i'm buying the tickets now",0,ham_B.jsonl,0.3647844028262867
+ham,Haha ur reply made me laugh so hard in the meeting,0,ham_B.jsonl,0.3018151225076915
+ham,Just now so shy to ask but can i borrow 10 bucks till tmr,0,ham_B.jsonl,0.28157584373597483
+ham,"Take ur time, i'm not in a hurry at all",0,ham_B.jsonl,0.342761916144973
+ham,Is it ok if i bring my sister along tonight,0,ham_B.jsonl,0.41856821528332455
+ham,"Sweet dreams, text me when u wake up",0,ham_B.jsonl,0.4754990760279111
+ham,"Heading to the mrt now, which line u taking",0,ham_B.jsonl,0.24995295879318985
+ham,"Shucks i missed the last bus, can i sleep at ur place",0,ham_B.jsonl,0.26071254084156703
+ham,Miss the old days when we just hung out at the void deck,0,ham_B.jsonl,0.27574168461676335
+ham,Don't forget to bring snacks for the movie marathon,0,ham_B.jsonl,0.38062004040217057
+ham,"You better call me back, i've been waiting all evening",0,ham_B.jsonl,0.3636615781860078
+ham,Please can u remind me what time the meeting is,0,ham_B.jsonl,0.3890389792337282
+ham,"Wow ur new haircut looks great, suits u well",0,ham_B.jsonl,0.336522785696641
+ham,"Waiting at the usual place, take ur time",0,ham_B.jsonl,0.3280200861602985
+ham,Did u see the match last night? Unbelievable ending,0,ham_B.jsonl,0.5766886110226717
+ham,"Pass me ur number again, i lost my old phone",0,ham_B.jsonl,0.3985270617051426
+ham,"Happy to hear that, u deserve it so much",0,ham_B.jsonl,0.36791640088054595
+ham,"Gonna be a bit busy, so will reply later ok",0,ham_B.jsonl,0.3285129608354667
+ham,"I'm craving something sweet, wanna go get ice cream",0,ham_B.jsonl,0.3810760599932994
+ham,"Ooh i love that song, play it again",0,ham_B.jsonl,0.33773928436014966
+ham,"Sorry i can't make it tmr, got family stuff",0,ham_B.jsonl,0.3768150694761835
+ham,"Come on, one more game then we go home",0,ham_B.jsonl,0.4040595527841905
+ham,"You are the best, seriously, thanks for helping me out",0,ham_B.jsonl,0.4066100917646603
+ham,We still on for coffee at 3? I'll be a little late,0,ham_B.jsonl,0.3419064531010475
+ham,The flight got delayed so i'll be home only after midnight,0,ham_B.jsonl,0.39063022229678873
+ham,"Haha ok boss, i'll be there on time this once",0,ham_B.jsonl,0.2787912410039716
+ham,"Eh ur turn to choose the movie, last time i chose",0,ham_B.jsonl,0.2848722773199585
+ham,Sleep tight and dont let the bed bugs bite,0,ham_B.jsonl,0.32846886434681444
+ham,"Fine, but ur paying for the parking",0,ham_B.jsonl,0.27950586338325917
+ham,Say hi to ur family for me,0,ham_B.jsonl,0.493755651685484
+ham,"I think i'm falling sick, throat so sore",0,ham_B.jsonl,0.3474964611402262
+ham,Hey where did u keep the spare remote,0,ham_B.jsonl,0.2781319434522642
+ham,"Aiyah why u never tell me earlier, now i got other plans",0,ham_B.jsonl,0.2741724124720355
+ham,Ur voice message made me smile all day,0,ham_B.jsonl,0.36392145845296225
+ham,"Lol the waiter gave us the wrong order again, we ate it anyway",0,ham_B.jsonl,0.30002267032541297
+ham,"Thanks for waiting, sorry i took so long",0,ham_B.jsonl,0.5967392195178545
+ham,"Do u think we can leave early, i'm so tired",0,ham_B.jsonl,0.3017182519603171
+ham,"Yay finally weekend, what's the plan",0,ham_B.jsonl,0.31565059483095326
+ham,I saved ur seat but the teacher is giving me dirty looks,0,ham_B.jsonl,0.26320766492144004
+ham,"Just wanted to hear ur voice, call me when free",0,ham_B.jsonl,0.38737170801921905
+ham,"Okie dokie, see u soon then",0,ham_B.jsonl,0.6977767063343729
+ham,"Congrats on the new job, drinks on me this weekend",0,ham_B.jsonl,0.2821619737590527
+ham,Hey remember me? We sat together in chemistry class,0,ham_B.jsonl,0.3686172194532889
+ham,"Leaving the house now, don't start without me",0,ham_B.jsonl,0.5227980929169134
+ham,Ok thx,0,ham_B.jsonl,0.43678294518287264
+ham,Haha ok,0,ham_B.jsonl,0.5078086932935764
+ham,Call me,0,ham_B.jsonl,0.5363295562675551
+ham,Home already?,0,ham_B.jsonl,0.6171994579568888
+ham,Almost there,0,ham_B.jsonl,0.6611656258959029
+ham,Dun lah,0,ham_B.jsonl,0.3499046273099616
+ham,So cute,0,ham_B.jsonl,0.3322468493370957
+ham,Nah im good,0,ham_B.jsonl,0.39746537953496347
+ham,Cannot make it sorry,0,ham_B.jsonl,0.38030356374560165
+ham,U eat already?,0,ham_B.jsonl,0.6247532077813371
+ham,Reaching soon,0,ham_B.jsonl,0.6648224326355935
+ham,Aiyo so sad,0,ham_B.jsonl,0.45269644638037615
+ham,I'm hungry,0,ham_B.jsonl,0.6629491740192305
+ham,Miss u babe,0,ham_B.jsonl,0.4637598712234829
+ham,Love u too,0,ham_B.jsonl,0.5565628544465386
+ham,Hugs,0,ham_B.jsonl,0.2510639852128769
+ham,Wake up lazy,0,ham_B.jsonl,0.31990469088889756
+ham,Sure why not,0,ham_B.jsonl,0.4208581096959283
+ham,Lol same,0,ham_B.jsonl,0.4740980494121704
+ham,Hey you,0,ham_B.jsonl,0.46319073898086294
+ham,Still waiting here,0,ham_B.jsonl,0.4624137638424091
+ham,Tonight ok?,0,ham_B.jsonl,0.4483959876480083
+ham,U free now?,0,ham_B.jsonl,0.6639786485756904
+ham,Ok see u,0,ham_B.jsonl,0.6282728624277368
+ham,No worries,0,ham_B.jsonl,0.503749791670274
+ham,Take care ya,0,ham_B.jsonl,0.5274750346104682
+ham,Gtg ttyl,0,ham_B.jsonl,0.42588874287462897
+ham,Haha funny,0,ham_B.jsonl,0.43461098771547146
+ham,Come over la,0,ham_B.jsonl,0.44137831751760565
+ham,Sleepy,0,ham_B.jsonl,0.390155056586782
+ham,Just woke up,0,ham_B.jsonl,0.35467645175696416
+ham,Dont be like that,0,ham_B.jsonl,0.5640596734125087
+ham,Whos coming?,0,ham_B.jsonl,0.48836881462009124
+ham,Kk later,0,ham_B.jsonl,0.26064297922932406
+ham,Pick me up?,0,ham_B.jsonl,0.5921137087395297
+ham,Wat happened,0,ham_B.jsonl,0.6302295162453863
+ham,Omg really,0,ham_B.jsonl,0.4864714696567854
+ham,Thank u so much,0,ham_B.jsonl,0.5057950478261027
+ham,Oh ok lor,0,ham_B.jsonl,0.5588157666111969
+ham,Dun forget ah,0,ham_B.jsonl,0.3275800535812906
+ham,I'm bored,0,ham_B.jsonl,0.48542092215625704
+ham,Ya me too,0,ham_B.jsonl,0.4086893417317029
+ham,Safe trip,0,ham_B.jsonl,0.4445075200596108
+ham,Gd nite,0,ham_B.jsonl,0.48941540743476447
+ham,Happy bday!,0,ham_B.jsonl,0.49602742470707495
+ham,Congrats lah,0,ham_B.jsonl,0.39872900016845886
+ham,"Nice, enjoy",0,ham_B.jsonl,0.47830446113673925
+ham,Cant talk now,0,ham_B.jsonl,0.5656809352013741
+ham,See u in class,0,ham_B.jsonl,0.5999143748904252
+ham,Wanna hang out?,0,ham_B.jsonl,0.42168949377823667
+ham,Im at the gate,0,ham_B.jsonl,0.34038248357715223
+ham,Got seat or not,0,ham_B.jsonl,0.5402659015391682
+ham,Chill la,0,ham_B.jsonl,0.38638474465038464
+ham,Gonna shower first,0,ham_B.jsonl,0.4354141409214243
+ham,Ok i call u back,0,ham_B.jsonl,0.4792832272207729
+ham,"I'm done, u?",0,ham_B.jsonl,0.44926718975522123
+ham,Fine lor,0,ham_B.jsonl,0.5670767075393284
+ham,ok see u at 6,0,ham_C.jsonl,0.4769502071968291
+ham,"Running late, bus stuck at the junction. Start without me",0,ham_C.jsonl,0.2994091356870569
+ham,mum says dinner is at 7 dont be late again,0,ham_C.jsonl,0.36120032881614755
+ham,can u pick up the kids from school today? i have a meeting that wont end,0,ham_C.jsonl,0.3393878693390617
+ham,call me when ur free,0,ham_C.jsonl,0.6413641417622629
+ham,Got the milk and eggs. Do we need bread too or is there still some,0,ham_C.jsonl,0.2869063859095126
+ham,"lecture cancelled lor, prof is sick",0,ham_C.jsonl,0.3765773121308445
+ham,"ya i submitted the assignment last nite, 11.58pm. so close",0,ham_C.jsonl,0.2290862846309405
+ham,Can I borrow 20 quid till friday? Will pay u back when I get paid,0,ham_C.jsonl,0.3107552803144727
+ham,k,0,ham_C.jsonl,0.5284512831660362
+ham,wat time does ur exam start 2moro,0,ham_C.jsonl,0.3504777667328534
+ham,"Dad is picking you up at the station at half 5, wait by the main entrance",0,ham_C.jsonl,0.33853739169687863
+ham,"the electric bill came, its 63 pounds this month. can u transfer ur half",0,ham_C.jsonl,0.22855108835691895
+ham,Dentist appointment moved to thursday 10am so i cant do the school run,0,ham_C.jsonl,0.3763959365916205
+ham,eh u got the notes for tutorial 4 anot? i missed it,0,ham_C.jsonl,0.3095225806630601
+ham,Free for lunch? I finish my shift at 1,0,ham_C.jsonl,0.47203782833791247
+ham,"Her number is 07700 900123, tell her I gave it to u",0,ham_C.jsonl,0.3014968512844666
+ham,"pls bring ur calculator for the test, i forgot mine again",0,ham_C.jsonl,0.2514862610041737
+ham,Heading to Tesco now. Need anything besides the usual?,0,ham_C.jsonl,0.34558359569582014
+ham,ok lah i wait for u at the canteen,0,ham_C.jsonl,0.314223227768068
+ham,Can you cover my shift on saturday? I will do your sunday in return,0,ham_C.jsonl,0.35420247733946936
+ham,Train is delayed 20 mins. Will text when i get to the platform,0,ham_C.jsonl,0.21045809639331903
+ham,we won the quiz night!! prize was a 20 pound voucher for the pub so drinks on us,0,ham_C.jsonl,0.22375876486632662
+ham,thanks for the lift,0,ham_C.jsonl,0.41251348877302035
+ham,Do u still have my umbrella? It is raining and i need it back,0,ham_C.jsonl,0.2824371743655032
+ham,"my project group meeting is at 3 in the library, level 2. dont forget ur part",0,ham_C.jsonl,0.3706344278671429
+ham,"Mum can you call me back, my credit is almost finished",0,ham_C.jsonl,0.33239138265733903
+ham,is the offer still on for the spare ticket? i can pay cash tonight,0,ham_C.jsonl,0.44810857485573075
+ham,Boss wants the report by noon tomorrow. Can u send me ur section before 10,0,ham_C.jsonl,0.29662030116196775
+ham,where r u,0,ham_C.jsonl,0.5224806372444772
+ham,"I left my keys at yours, can u leave them under the mat",0,ham_C.jsonl,0.3071719136860393
+ham,"Flight lands at 14:40, terminal 2. Dont worry about picking me up, i will take the bus",0,ham_C.jsonl,0.21911514622897033
+ham,"eh the mrt broke down again, i will be 30 min late for class lor",0,ham_C.jsonl,0.3539520938906815
+ham,"Just paid the rent, 450. Sending u the screenshot",0,ham_C.jsonl,0.19127693772891574
+ham,Can u txt me the address again? I deleted it by accident,0,ham_C.jsonl,0.47334891031924897
+ham,ok thanks,0,ham_C.jsonl,0.5086753067491387
+ham,Parents evening is next tuesday at 6.30. Can u make it or should i go alone,0,ham_C.jsonl,0.3727373091029023
+ham,"Dun forget to buy the stuff for tmr's bbq. Sausages, buns and charcoal",0,ham_C.jsonl,0.196376765220709
+ham,i call u later ok? in a lecture now,0,ham_C.jsonl,0.4195564645837796
+ham,Free this weekend? Thinking of going to see grandma on sunday,0,ham_C.jsonl,0.3012973039143061
+ham,Got a B+ for my essay! Not bad considering i wrote it in one night,0,ham_C.jsonl,0.2679366074285451
+ham,hey can u lend me ur bike for the afternoon? mine has a flat,0,ham_C.jsonl,0.31202642219058996
+ham,Landlord is coming at 4 to fix the boiler so someone needs to be home,0,ham_C.jsonl,0.2899321145870702
+ham,"Sorry im late, traffic is terrible. Order for me, i will have the usual",0,ham_C.jsonl,0.23241508942732286
+ham,no class 2moro,0,ham_C.jsonl,0.4939681635313199
+ham,Do you want to win a bet? I say the exam is on the 14th and you say the 15th. Loser buys lunch,0,ham_C.jsonl,0.24529812000575038
+ham,pls remind me to call the bank on monday morning,0,ham_C.jsonl,0.408908415120638
+ham,Can u help me move the sofa this saturday? I will buy pizza after,0,ham_C.jsonl,0.37457103888703935
+ham,ya la i reach there in 10 min,0,ham_C.jsonl,0.3948178204116462
+ham,"Your sister called, she said call her back when you get this",0,ham_C.jsonl,0.37049803213579935
+ham,My phone is dying so if i dont reply just meet me at the cinema at 7.15,0,ham_C.jsonl,0.30765874741947413
+ham,"Remember we have the dentist at 9 tmr, dont eat breakfast too late",0,ham_C.jsonl,0.31697584905077786
+ham,Dinner at ur place tonight? i can bring dessert,0,ham_C.jsonl,0.4624499953430103
+ham,"Where is the lab for chemistry practical, i am lost",0,ham_C.jsonl,0.34476396278737453
+ham,Can u transfer me 15 bucks for the taxi? I paid for both of us,0,ham_C.jsonl,0.247760584369197
+ham,"Left the washing in the machine, can u hang it up before u go out",0,ham_C.jsonl,0.292703336835601
+ham,"Final exam timetable is out. Mine is on the 3rd, 9am, hall B. What about u",0,ham_C.jsonl,0.2910126602650551
+ham,"Dont worry about the cash, i will get it from the atm near the station",0,ham_C.jsonl,0.3005016246593142
+ham,mum i got the job! start monday at 8.30,0,ham_C.jsonl,0.43850465784142656
+ham,hows ur fever now,0,ham_C.jsonl,0.35164440470669517
+ham,Please remember to pay the phone bill today otherwise they will cut us off,0,ham_C.jsonl,0.3590645934282128
+ham,Can you send me ur address so the taxi knows where to pick u up,0,ham_C.jsonl,0.455595740224181
+ham,i think i left my wallet on the bus. can u call my number and see if anyone picks up,0,ham_C.jsonl,0.33228507782221345
+ham,see u in 5,0,ham_C.jsonl,0.351374610737346
+ham,"Prof moved the deadline to friday! Thank god, i havent even started",0,ham_C.jsonl,0.274484863963754
+ham,Picking up the cake at 4 then coming straight to nans. Dont tell her,0,ham_C.jsonl,0.3406761819821898
+ham,Our shift swap is approved by the manager. See u thursday evening,0,ham_C.jsonl,0.33687169787545507
+ham,Got ur message. Will call u after dinner,0,ham_C.jsonl,0.3811654659366739
+ham,u free tonight?,0,ham_C.jsonl,0.6120234468120962
+ham,I entered a free raffle at the school fair and won a hamper! Come and help me eat it,0,ham_C.jsonl,0.20867837193906116
+ham,How much is the train fare to Manchester? Dad wants to know before he books,0,ham_C.jsonl,0.32023992924780137
+ham,I need to hand in my form by 5pm. Can u drop it at the office for me,0,ham_C.jsonl,0.29680882235542744
+ham,"thx for the help with maths, i finally understand it",0,ham_C.jsonl,0.3182628959255573
+ham,"Dun bring ur laptop 2moro, the lab got computers already",0,ham_C.jsonl,0.27509868935545356
+ham,Please text me when you get home safe,0,ham_C.jsonl,0.40247688303377527
+ham,"Come down and open the door, i am downstairs with the shopping",0,ham_C.jsonl,0.35959715487930416
+ham,Stuck in a meeting till 4. Can your mum get Jake today?,0,ham_C.jsonl,0.3111073048798901
+ham,I paid the deposit already so they should hold the room for us,0,ham_C.jsonl,0.3002949250136286
+ham,Whats the wifi password at yours?,0,ham_C.jsonl,0.5192741312421231
+ham,Did u get the call from the doctor's? They said they would ring about the results,0,ham_C.jsonl,0.29565641514537283
+ham,"Tutor says we must email him the draft first, then he will tell us if its ok to proceed",0,ham_C.jsonl,0.24681621371697451
+ham,"ur bus is the 52, it leaves from stop C at 8.10. dont miss it",0,ham_C.jsonl,0.3151095957767112
+ham,"the car is at the garage, they say its ready on wednesday. will cost around 120",0,ham_C.jsonl,0.41834820787274485
+ham,"Can u call me, i need to talk to u about something",0,ham_C.jsonl,0.45925355274276525
+ham,Haha yes i will be there. Save me a seat near the back lor,0,ham_C.jsonl,0.35480234038556335
+ham,"Birthday dinner for Dad is at 8 on saturday, the Italian place on High Street. Dont be late",0,ham_C.jsonl,0.2879851861738844
+ham,"I got extra tickets for the school play. 5 pounds each, want some for ur parents?",0,ham_C.jsonl,0.22029291430115427
+ham,"hey sorry i missed ur call, was in the shower",0,ham_C.jsonl,0.5716485887468656
+ham,"Can u buy me a coffee when u pass the cafe, will give u the money later",0,ham_C.jsonl,0.30929073140325514
+ham,Presentation went well! Lecturer liked our slides,0,ham_C.jsonl,0.27136797514765804
+ham,pls ask ur mum if i can stay over fri nite,0,ham_C.jsonl,0.3059098470741067
+ham,I will be working late tonight so there is leftover rice in the fridge,0,ham_C.jsonl,0.3181529096488446
+ham,Library closes at 10 tonight so we need to go by 9.45,0,ham_C.jsonl,0.3887479036481116
+ham,"On the way to ur house. What was the door number again, 24 or 42?",0,ham_C.jsonl,0.37014399692316485
+ham,Wait for me at the gate,0,ham_C.jsonl,0.32269302492344815
+ham,Is the quiz on chapter 5 or chapters 5 and 6? Cant find the email,0,ham_C.jsonl,0.30212124654270206
+ham,"Tell dad the plumber is coming between 12 and 2, someone has to be home",0,ham_C.jsonl,0.307483663624855
+ham,"Hi, its Sarah from work. Just saving ur number. Call me if the schedule changes",0,ham_C.jsonl,0.2792516602063027
+ham,i need to top up my phone but the shop is closed. can u call me instead of me calling u,0,ham_C.jsonl,0.4222952591166776
+ham,"Have you eaten yet? I am making pasta, there is enough for 3",0,ham_C.jsonl,0.33020592694310946
+ham,"Bro can u lend me 10 dollars for lunch, left my wallet in the hostel",0,ham_C.jsonl,0.2486041491352727
+ham,Doing the weekly shop tonight. Text me anything u want before 6,0,ham_C.jsonl,0.36751815840178426
+ham,My interview is at 2.30 tmr. Wish me luck!,0,ham_C.jsonl,0.2924219978933966
+ham,"dun need to fetch me la, i take grab",0,ham_C.jsonl,0.4586760678901563
+ham,"Mum, there is a special offer on at the supermarket, 2 for 1 on yoghurt. Want me to get some for u",0,ham_C.jsonl,0.29393351876542245
+ham,Group chat for the assignment is made. Everyone must reply with ur student number,0,ham_C.jsonl,0.2873200332388601
+ham,"Please call the school, they said Emma has a temperature and needs to go home",0,ham_C.jsonl,0.2982343937636451
+ham,ya i am outside already,0,ham_C.jsonl,0.7240808686098841
+ham,My flight got cancelled so ill be back a day later. Can u feed the cat,0,ham_C.jsonl,0.2770015538877835
+ham,Whats the dress code for the work dinner? Smart or casual,0,ham_C.jsonl,0.3945605211192866
+ham,"Gonna sleep early, exam at 8 tomorrow",0,ham_C.jsonl,0.3032555892157429
+ham,"Can u print my essay for me? i will pay u for the paper, 50p a page right",0,ham_C.jsonl,0.2718325687913375
+ham,Cousin's wedding is on the 21st. Dad wants everyone to book their train tickets this week,0,ham_C.jsonl,0.21694486894478657
+ham,I found ur charger in my bag. Will bring it to uni tmr,0,ham_C.jsonl,0.2579766281066623
+ham,"Sure, no prob",0,ham_C.jsonl,0.6282126647646461
+ham,They gave me the day off so i can come with u to the hospital,0,ham_C.jsonl,0.38827548673163503
+ham,Remember to bring ur ic tomorrow for the registration,0,ham_C.jsonl,0.38350252565839515
+ham,Hey did u hear? The shop where i work is giving staff a free lunch on friday,0,ham_C.jsonl,0.28189895929155195
+ham,ok la. can u ask him to call me back tonite,0,ham_C.jsonl,0.45524480013209045
+ham,"The prize for the pub quiz is 50 pounds cash. We need 4 people, are u in?",0,ham_C.jsonl,0.2614891111005706
+ham,I have a doctors appt at 11 so will be in the office after lunch,0,ham_C.jsonl,0.3465324449212638
+ham,"Mum your phone is going straight to voicemail, pls charge it and call me",0,ham_C.jsonl,0.2917893670988264
+ham,"Nope, still on the bus",0,ham_C.jsonl,0.6168449334293599
+ham,Sorry cant make it to the lecture. Can u save me a handout,0,ham_C.jsonl,0.30004763740402773
+ham,"Take the 7.45 train, not the 8.15 otherwise u will miss the interview",0,ham_C.jsonl,0.2719087084944674
+ham,"i bought the wrong size trainers. receipt is in the bag, can u return them for me on sat",0,ham_C.jsonl,0.25955392508230446
+ham,"Thats ok, i will cook tonight",0,ham_C.jsonl,0.3669869005937897
+ham,"Yes call me anytime after 8, i am free the whole evening",0,ham_C.jsonl,0.32711920777691206
+ham,"Is this ur new number? Saved it, thanks",0,ham_C.jsonl,0.45349079367902734
+ham,"Dont forget Tommys football practice at 5, boots are by the door",0,ham_C.jsonl,0.2877976146265038
+ham,Can u tell me the room number for the exam? I only remember its on the 3rd floor,0,ham_C.jsonl,0.3945553725309915
+ham,Just got paid. Transferring u the 40 i owe now,0,ham_C.jsonl,0.22813773886990538
+ham,haha ok see u there,0,ham_C.jsonl,0.5376160722799598
+ham,Why is the lift always broken. Walking up 9 floors now with groceries,0,ham_C.jsonl,0.28444560452450673
+ham,Pls take the rubbish out before u leave,0,ham_C.jsonl,0.28994183991720374
+ham,"Offer letter came in the post today! Salary is better than i expected, will tell u more tonite",0,ham_C.jsonl,0.30708506292783166
+ham,u going for the career fair? free pizza i heard,0,ham_C.jsonl,0.42775960180237144
+ham,"my cousin will meet u at the airport, his number is 9123 4567",0,ham_C.jsonl,0.26730301499277137
+ham,"Dont call me before 10 on sunday, im sleeping in",0,ham_C.jsonl,0.37318099194865206
+ham,"Lunch is on me today, you got it last time",0,ham_C.jsonl,0.39739730738809464
+ham,I forgot my student card. Can u let me in at the library gate,0,ham_C.jsonl,0.43599316580562625
+ham,Grandpa is out of hospital! Mum says we can visit after 3,0,ham_C.jsonl,0.24626117666982733
+ham,ya,0,ham_C.jsonl,0.4583002852507142
+ham,How was the driving test?? Did u pass,0,ham_C.jsonl,0.4729852261623339
+ham,"Taxi is outside, come down now pls",0,ham_C.jsonl,0.31654315775398495
+ham,Lab report is due at 9am. I only did half. Pls tell me u did the graph,0,ham_C.jsonl,0.20867741176313737
+ham,"The kids are asleep finally. Call me if u need anything, i am up till late",0,ham_C.jsonl,0.38297842741258525
+ham,"Can u get me a prize for the raffle at the church fete? I will give u the money, anything under 5 quid",0,ham_C.jsonl,0.2554072012492684
+ham,Aiyo i missed the last bus. Can i crash at ur place,0,ham_C.jsonl,0.28105104831386385
+ham,Mr Tan said tmr's class is at lecture theatre 2 instead,0,ham_C.jsonl,0.314033157723332
+ham,"i got ur parcel from the post office, they charged 3 pounds for the late fee",0,ham_C.jsonl,0.2679277815786784
+ham,"Sorry for the late reply, battery died. What did i miss",0,ham_C.jsonl,0.5099592827438678
+ham,Let me know when ur leaving work,0,ham_C.jsonl,0.47786769744484964
+ham,Booked the table for 6 people at 7.30. Name is under mine,0,ham_C.jsonl,0.31726427067744273
+ham,Can your brother give me a ride to the match on sat? I will chip in for petrol,0,ham_C.jsonl,0.36895175831737725
+ham,pls bring the form with ur dads signature,0,ham_C.jsonl,0.22960647274138163
+ham,Wat u want for dinner? Chicken rice or noodles,0,ham_C.jsonl,0.3843792116205986
+ham,"Got to run, boss is walking over. Ttyl",0,ham_C.jsonl,0.3418751694140788
+ham,"Just checked, the exam venue is the sports hall not the main building",0,ham_C.jsonl,0.2438044233825902
+ham,Your gran called twice. She wants to know if u are coming for tea on sunday,0,ham_C.jsonl,0.41253638054726405
+ham,I owe u a drink. Free tonight?,0,ham_C.jsonl,0.4509829437655649
+ham,ok will do,0,ham_C.jsonl,0.590073628396347
+ham,Can u meet me at the bank at 2? I need someone to go with me to sign the papers,0,ham_C.jsonl,0.25230038933810095
+ham,"Sorry mate i cant lend u any cash this month, rent took everything. Next month for sure",0,ham_C.jsonl,0.33297093766332236
+ham,I will call u from the landline cos my mobile has no signal here,0,ham_C.jsonl,0.31661965504821993
+ham,Tmr is the last day to hand in the forms. Dont say i never remind u,0,ham_C.jsonl,0.30980067082203694
+ham,Did the school send u the trip letter? 15 pounds and a packed lunch by monday,0,ham_C.jsonl,0.2683761759207992
+ham,leaving now,0,ham_C.jsonl,0.6241044898266177
+ham,She said the interview went ok but they will only call back next week,0,ham_C.jsonl,0.2858041994296952
+ham,Late shift tonight so ill see u when i see u,0,ham_C.jsonl,0.4023710335748279
+ham,Can u check if the post came? I am expecting my exam results,0,ham_C.jsonl,0.26431626443194667
+ham,"Got a free period after maths, wanna grab food?",0,ham_C.jsonl,0.24425167438441545
+ham,My cousin is selling his old laptop for 150. Interested? His number is 07911 123456,0,ham_C.jsonl,0.25413445288351044
+ham,"At the hospital with mum. Everything is ok, just routine checks. Will update u later",0,ham_C.jsonl,0.313356114955945
+ham,"Its ur turn to cook tonite, i did it yesterday",0,ham_C.jsonl,0.3803745404004739
+ham,"ya i know, i also dunno wat the question wants",0,ham_C.jsonl,0.3414283590273737
+ham,Dont forget the cake candles,0,ham_C.jsonl,0.37441517539094155
+ham,I reached the carpark. Which exit are u at?,0,ham_C.jsonl,0.3227613203089984
+ham,the winner of our fantasy football league has to buy everyone a pint. its u this week lol,0,ham_C.jsonl,0.22190480669422905
+ham,"Hi Mrs Lee, this is Daniel. I can babysit on friday from 6 to 11 if u still need me",0,ham_C.jsonl,0.24390527980408183
+ham,"Sis, can u spot me 30 for the concert ticket? I will pay u back after my pay day",0,ham_C.jsonl,0.3369216215972431
+ham,"Just woke up, running to class",0,ham_C.jsonl,0.35334870182508193
+ham,Please sign for the delivery if i am not back by 3. Its my textbooks,0,ham_C.jsonl,0.27178277767738007
+ham,Whats ur mums birthday again? I want to get her a card,0,ham_C.jsonl,0.36517200068589284
+ham,"Cant talk now, ill txt u after work",0,ham_C.jsonl,0.3205158297177267
+ham,Walked the dog already so u dont have to. He is asleep on the sofa,0,ham_C.jsonl,0.2784897208640633
+ham,Our flight leaves 6am so we need to be at the airport by 4. Alarm set for 2.30,0,ham_C.jsonl,0.25010559535238175
+ham,"u r the best, thx for covering for me",0,ham_C.jsonl,0.23945859551926613
+ham,"The meeting with the supervisor is at 10, his office is on level 5 next to the lift",0,ham_C.jsonl,0.3236388431534981
+ham,Hey are you still coming to the open day? Mum says there is a free tour at 11,0,ham_C.jsonl,0.3068550488138014
+ham,dinner ready,0,ham_C.jsonl,0.4194773640331899
+ham,ok i tell her u will be late,0,ham_C.jsonl,0.5034136859706965
+ham,Please can u pick up my prescription on the way home? Its at the chemist near the station,0,ham_C.jsonl,0.41637044889517894
+ham,I told the teacher u were ill. Dont forget to bring a note tmr,0,ham_C.jsonl,0.3501659215204722
+ham,Anyone have a spare charger? Mine just died and i have a 3 hour bus ride,0,ham_C.jsonl,0.250314067790673
+ham,"Back at the dorm. Door is unlocked, come in whenever",0,ham_C.jsonl,0.25776946941099044
+ham,Cant find the receipt for the printer. Do u know where dad put it? Its still under warranty,0,ham_C.jsonl,0.27927566737164994
+ham,"Thanks for dinner, it was lovely",0,ham_C.jsonl,0.45037494543958423
+ham,Is anybody going to the supermarket? i need some rice and eggs,0,ham_C.jsonl,0.24902418513249505
+ham,what time is the study group,0,ham_C.jsonl,0.3682962961730535
+ham,My boss gave me a bonus of 100 pounds. Dinner is on me this weekend!,0,ham_C.jsonl,0.3550875643314396
+ham,Can u call the plumber again? He said he will come yesterday but never showed up,0,ham_C.jsonl,0.3334196992134073
+ham,Parking ticket arrived in the post. Its 35 quid if we pay in 14 days. Ugh,0,ham_C.jsonl,0.2491968563457316
+ham,Exam went terrible. Dont ask,0,ham_C.jsonl,0.29092255592061345
+ham,"Meet me outside the lecture hall after class, i will return ur book",0,ham_C.jsonl,0.33039709128637845
+ham,u better not be late for the interview. Set 2 alarms!,0,ham_C.jsonl,0.29796977799682606
+ham,"Bring a jacket, its freezing in the exam hall",0,ham_C.jsonl,0.32559855543917954
+ham,Got ur text. Mum says yes u can come over after school,0,ham_C.jsonl,0.28437020564325893
+ham,"Going to the market at 7, u want to follow?",0,ham_C.jsonl,0.32365903447635785
+ham,I cant find my passport. Did i leave it at ur house?,0,ham_C.jsonl,0.32309833328775805
+ham,"Hello, this is Mark's mum. He is at our place and will stay for dinner, i will drop him home at 8",0,ham_C.jsonl,0.3026145601817285
+ham,"Done with work, home in 30",0,ham_C.jsonl,0.2983498880925724
+ham,"My sister is sitting her driving theory test today, cross ur fingers for her",0,ham_C.jsonl,0.2838377169816712
+ham,Let me know if u need me to bring anything for the potluck,0,ham_C.jsonl,0.3711984787866785
+ham,"Pls dun tell prof i copied ur code, haha",0,ham_C.jsonl,0.23441981039103704
+ham,Just reminding u to call the council about the bin collection. They missed us twice,0,ham_C.jsonl,0.2543742887484382
+ham,Gym at 6? Or are u too tired after work,0,ham_C.jsonl,0.273534463076042
+ham,ok bye,0,ham_C.jsonl,0.6190795063009845
+ham,Dad has the car tonight so i will take the bus to practice. Back around 8,0,ham_C.jsonl,0.38343909830397793
+ham,"How much do i owe u for the groceries? I only have a 50 note, can pay u tmr",0,ham_C.jsonl,0.29786697879811935
+ham,"I got u a seat at the front, come quick the talk is starting",0,ham_C.jsonl,0.3083453515527608
+ham,Assignment 2 is harder than i thought. Wanna meet up and go thru it tmr?,0,ham_C.jsonl,0.30598925122864
+ham,"Tell mum i am fine, the phone signal is bad up in the hills",0,ham_C.jsonl,0.2841597681536236
+ham,Anyone know if the canteen takes card or cash only?,0,ham_C.jsonl,0.2585588847542354
+ham,"Pls reply when u see this, its about tmr's plan",0,ham_C.jsonl,0.30241255003598144
+ham,u coming to the family lunch or not? Auntie is asking,0,ham_C.jsonl,0.3583856994673807
+ham,"Alright, bring the files and we will sort it out at the office tmr morning",0,ham_C.jsonl,0.33729798203326344
+ham,I got the keys from the agent. We can move in on saturday at 10,0,ham_C.jsonl,0.25036555271398736
+ham,"Dun worry la, i will wait for u",0,ham_C.jsonl,0.28069432641226155
+ham,Please text me the time of ur bus so i can meet u at the stop,0,ham_C.jsonl,0.3679424960051415
+ham,"Please call me asap, my laptop crashed and i lost my whole assignment",0,ham_C.jsonl,0.259278598898517
+ham,Hows the new job treating u?,0,ham_C.jsonl,0.3589038060928578
+ham,you forgot ur lunchbox again. i will drop it at the school office,0,ham_C.jsonl,0.2908665290954647
+ham,"The tickets are 12 each, 36 for all of us. I will collect the money on friday",0,ham_C.jsonl,0.27237737742236834
+ham,"Ok i will bring the projector, u bring the slides",0,ham_C.jsonl,0.3138363158566378
+ham,ive got a free pass for the museum if u want to come with me sat,0,ham_C.jsonl,0.26248698180803587
+ham,"Gotta go, mum is calling",0,ham_C.jsonl,0.3729951049163854
+ham,"Sorry i forgot to tell u, the supervisor meeting got moved to monday",0,ham_C.jsonl,0.39334523559139484
+ham,Is it ok if i bring my friend along to the barbecue? She is vegetarian,0,ham_C.jsonl,0.263806454217634
+ham,"I have a free ticket to the football for sunday, dad cant go. Interested?",0,ham_C.jsonl,0.25282370141136074
+ham,Landed safe. Will call when i get to the hotel,0,ham_C.jsonl,0.36777724685783575
+ham,can u wake me up at 6 tmr,0,ham_C.jsonl,0.3676080008858788
+ham,"Cant find a parking spot anywhere. Might be 15 mins late, sorry!",0,ham_C.jsonl,0.2574245213911054
+ham,He wants 200 for the bike but i will try to get it down to 170,0,ham_C.jsonl,0.2563220937726419
+ham,Didnt see ur message earlier. Yes i can drop u at the airport tomorrow,0,ham_C.jsonl,0.35075909288932855
+ham,"Dentist rang to confirm. Tuesday 3.15, dont be late",0,ham_C.jsonl,0.30023300256121477
+ham,Just reached KL. Hot as hell,0,ham_C.jsonl,0.42443082468650306
+ham,"Mum, can u wire me some money for books? About 80 would do, i will explain later",0,ham_C.jsonl,0.2607837385845868
+ham,Dun forget we have to submit the lab report in softcopy and hardcopy,0,ham_C.jsonl,0.4306689141701089
+ham,"It was a great night, thanks for having us. The kids loved it",0,ham_C.jsonl,0.37780695723812585
+ham,"Can u send me the pic of the timetable, i left mine at home",0,ham_C.jsonl,0.3119063478009191
+ham,"Work called, i need to go in early tomorrow. Can u take Lily to school",0,ham_C.jsonl,0.34896421604859107
+ham,Anyone want to split a taxi back from town? Its about 4 each if there are 3 of us,0,ham_C.jsonl,0.2505251018943218
+ham,"the tutor said first come first served for the extra consultation slots, so go early",0,ham_C.jsonl,0.36950313148452174
+ham,"Hi uncle, just letting u know we will reach by noon. Please keep lunch for us",0,ham_C.jsonl,0.3225560070153512
+ham,"I lost the game bet, so i am buying u dinner. Where do u wanna go",0,ham_C.jsonl,0.30084843597297534
+ham,Walking in now,0,ham_C.jsonl,0.43756001129737637
+ham,"Please give me a call, i have news about the flat",0,ham_C.jsonl,0.3350552905287669
+ham,"Mom says to wear something nice for the photo, nothing too casual",0,ham_C.jsonl,0.3495681126737705
+ham,Just finished the last paper!! Finally free. Celebrate tonight?,0,ham_C.jsonl,0.35030287659640497
+ham,Can i use ur printer? Mine has run out of ink and its due in an hour,0,ham_C.jsonl,0.2503174611407413
+ham,ok pls ask her to pass me the phone number of the tuition teacher,0,ham_C.jsonl,0.36394676248928354
+ham,"Ive put 20 pounds in ur account for the school trip, check it when u can",0,ham_C.jsonl,0.2772889369034593
+ham,My mate got us on the guest list for tonight. No cover charge,0,ham_C.jsonl,0.28248568161340204
+ham,R u coming back for the holidays or staying in the hostel?,0,ham_C.jsonl,0.34533972308740496
+ham,Will u be at the bus stop at 7.20? I am at the 7.15 one,0,ham_C.jsonl,0.3190117508098402
+ham,"Thanks for the reminder, i would have totally forgotten",0,ham_C.jsonl,0.30088840250490845
+ham,We need to buy a present for Tom. A tenner each? I will do the shopping,0,ham_C.jsonl,0.2968522776578851
+ham,Eh the manager said we can leave early if the stock check is done by 4,0,ham_C.jsonl,0.278757657409744
+ham,"She is fine now. Just a bit of a cold, back to school tomorrow",0,ham_C.jsonl,0.33345156506825685
+ham,Did u call the insurance company yet? They closed at 5 yesterday so try before lunch,0,ham_C.jsonl,0.2960488255970552
+ham,"Oh no, did u fail the quiz? Dont worry its only 5 percent of the grade",0,ham_C.jsonl,0.23872353493559725
+ham,I will text u the moment i step off the plane,0,ham_C.jsonl,0.28163764891525306
+ham,"Go home first, i will meet u there later",0,ham_C.jsonl,0.41248272609286246
+ham,Anything i can get for u from the pharmacy? I am going there now,0,ham_C.jsonl,0.31053510253034694
+ham,The class photo is tomorrow at 1pm. Wear the school uniform pls,0,ham_C.jsonl,0.29658676805010664
+ham,Could u call my mum and say i will be home late? My phone has no balance,0,ham_C.jsonl,0.4141453334181283
+ham,hi can u remind me what we have to read for tomorrow,0,ham_C.jsonl,0.41314534835959404
+ham,Whoever wins the bet gets free coffee for a week. Im going to win,0,ham_C.jsonl,0.25807412225787263
+ham,"Still at the clinic, the queue is crazy. Will be at least another hour",0,ham_C.jsonl,0.25994375112723395
+ham,Lend me ur pen,0,ham_C.jsonl,0.22993465490503484
+ham,"Mum, school trip money is due by thursday. 25 pounds in an envelope",0,ham_C.jsonl,0.29089308959053856
+ham,Just spoke to the tutor. He said extension is ok but only until monday noon,0,ham_C.jsonl,0.240634211670056
+ham,Rent is due on the 1st. Dont forget to pay ur share or Mr Ong will chase us,0,ham_C.jsonl,0.26870471293841447
+ham,"I am on the 8.05 to Leeds, back by 6 tomorrow",0,ham_C.jsonl,0.2950308819633663
+ham,"Dad, the car wont start. Can u come? I am outside the shopping centre",0,ham_C.jsonl,0.30396780913865357
+ham,"Cheers for the loan. Paying u back with interest, a pint",0,ham_C.jsonl,0.24922074677748401
+ham,Dude ur laptop is still at my house,0,ham_C.jsonl,0.3670244110005025
+ham,Anybody home? I forgot my key and its starting to rain,0,ham_C.jsonl,0.29096458023899985
+ham,"Make sure u collect the receipt, we can claim the travel expenses back from work",0,ham_C.jsonl,0.2618302070761645
+ham,"She cooked lunch for the whole family, over 20 people. Im so full",0,ham_C.jsonl,0.26600702460068626
+ham,"Exam results come out friday at 10am, check the portal",0,ham_C.jsonl,0.27245836145299074
+ham,hey r u awake,0,ham_C.jsonl,0.4005333877505416
+ham,Can i have ur mums phone number? I need to ask her about the carpool,0,ham_C.jsonl,0.2980643721190086
+ham,Just call me when the movie ends and i will come get u,0,ham_C.jsonl,0.40422753766571273
+ham,"no more slots left for the 10am session, only 2pm. I booked it for u",0,ham_C.jsonl,0.2462174302702644
+ham,"Can u cover the groceries this week? I will pay for next weeks, deal?",0,ham_C.jsonl,0.34617878069674446
+ham,"My exam is cancelled because of the strike! Free day, anyone for football?",0,ham_C.jsonl,0.23210183110875443
+ham,"Sorry, cant do sunday, family thing. How about monday after work",0,ham_C.jsonl,0.3108595595759686
+ham,i think the interview is on the 4th floor. Reception will tell u,0,ham_C.jsonl,0.282259881663606
+ham,pls dont call me at work unless its urgent,0,ham_C.jsonl,0.3940296502392467
+ham,u eat already? i buy supper for u,0,ham_C.jsonl,0.5294335593211215
+ham,Mr Jones is a nightmare. Gave us 3 assignments due on the same day,0,ham_C.jsonl,0.1966172183597749
+ham,"Wow. Its really cold out here, wear a scarf when u come",0,ham_C.jsonl,0.25348503675183004
+ham,"Cant make it for lunch, something came up. Raincheck?",0,ham_C.jsonl,0.322963179275469
+ham,"Left the front door open by mistake, sorry. Is everything ok in the house?",0,ham_C.jsonl,0.33086279750168707
+ham,"One sec, parking the car",0,ham_C.jsonl,0.408217774557024
+ham,My cousin is getting married in june. Save the date!,0,ham_C.jsonl,0.2500475850572689
+ham,"Ur dad says pls call the electrician back, he left 2 messages already",0,ham_C.jsonl,0.2882493782532008
+ham,I have a spare ticket for the graduation ceremony. Do u want it for ur gran?,0,ham_C.jsonl,0.2823615273925654
+ham,"Car boot sale on sunday, i am selling my old books for like 2 pounds each. Come say hi",0,ham_C.jsonl,0.2512904334228874
+ham,Thank u so much for the ride. Text me when u get back,0,ham_C.jsonl,0.3465614124702452
+ham,I submitted my cv. They said they will call within a week,0,ham_C.jsonl,0.23944925027034922
+ham,"Please come home early today, we are having guests for dinner",0,ham_C.jsonl,0.37797515873476056
+ham,ok i got it. see u after class,0,ham_C.jsonl,0.40928913834983266
+ham,Is the free shuttle bus running tonight or do we need to get a cab,0,ham_C.jsonl,0.2856372940336109
+ham,"Dun wait for me for lunch, i have a meeting till 2",0,ham_C.jsonl,0.374997273506882
+ham,He is late as usual. I will start the presentation first,0,ham_C.jsonl,0.2846883422967581
+ham,"i need ur help with the move, can u come saturday morning at 9? pizza and beer after",0,ham_C.jsonl,0.32745078910119735
+ham,"Sorry for calling so late, was stuck at the airport",0,ham_C.jsonl,0.2991930053178032
+ham,"Mom, I passed my driving test!!",0,ham_C.jsonl,0.3040885934958029
+ham,Haha no problem. Just text me the amount and i will transfer later,0,ham_C.jsonl,0.4744831305644224
+ham,Anything u want me to tell the lecturer? I am seeing him at 3,0,ham_C.jsonl,0.4131621481459705
+ham,"Bus 14 to the hospital, then walk 5 min. Ward 6B, visiting hours 2 to 4",0,ham_C.jsonl,0.2564254711885944
+ham,"I will be out with the kids at the park, call my mobile if u need me",0,ham_C.jsonl,0.3483603334564199
+ham,Wanna carpool tmr? I can pick u up at 7.40,0,ham_C.jsonl,0.27546496185003333
+ham,Oh ok. Then i will see u at the exam hall,0,ham_C.jsonl,0.3936476968050578
+ham,"Can u call me back in ten mins, i am just finishing a lecture",0,ham_C.jsonl,0.34865935288920663
+ham,"ive got the cash for the deposit, just need ur bank details",0,ham_C.jsonl,0.3593844745449182
+ham,She wants a lift to the station at 6. Can u do it or should i,0,ham_C.jsonl,0.3114693053348749
+ham,Heyy happy birthday!! Hope u have a great day. Drinks on me when i see u,0,ham_C.jsonl,0.532334186103086
+ham,"Please bring ur id card for the exam, they wont let u in without it",0,ham_C.jsonl,0.2608612274348908
+ham,"Nothing much, just doing laundry and studying",0,ham_C.jsonl,0.32151571990956646
+ham,Can u meet me at the bus interchange? I have a heavy bag,0,ham_C.jsonl,0.27231460683840997
+ham,I told Dad about the offer from the uni. He is really proud of u,0,ham_C.jsonl,0.3253757235312696
+ham,"going to the post office to send the package, anything else i can post for u",0,ham_C.jsonl,0.2964102245324425
+ham,"how come u never reply my text, everything ok?",0,ham_C.jsonl,0.3405942841252131
+ham,Did u watch the news? The trains are on strike tmr so we need a plan,0,ham_C.jsonl,0.2786050670951494
+ham,You can crash on the couch tonight. Spare blanket is in the cupboard,0,ham_C.jsonl,0.2889833804833714
+ham,"My shift ends at 11 but the last tube leaves at 11.30, so i should be fine",0,ham_C.jsonl,0.22986991056809886
+ham,Meeting rescheduled to 3.30 in room 204. Please be on time,0,ham_C.jsonl,0.2669309264496259
+ham,"Alright, ill ring u after the lesson",0,ham_C.jsonl,0.44681586614514746
+ham,"Just paid for the tickets online, 28 pounds. Will forward u the confirmation",0,ham_C.jsonl,0.26014835670108505
+ham,Dun forget to take ur medicine after dinner,0,ham_C.jsonl,0.36479188944281904
+ham,"Really sorry, i cant lend u the money. I am short too this month",0,ham_C.jsonl,0.3118597064708965
+ham,"Tell her i said thank you for the hamper, it was really kind of her",0,ham_C.jsonl,0.37479409497683114
+ham,Lol ok. I will bring snacks,0,ham_C.jsonl,0.4148215157729875
+ham,Our team won first prize at the hackathon! It was just a mug and a 50 dollar voucher but still,0,ham_C.jsonl,0.22442573336401747
+ham,"Can u grab my jacket from the hall, its in the cupboard",0,ham_C.jsonl,0.3339801585679349
+ham,"Mum is at the clinic till 5, i will take Ben to swimming",0,ham_C.jsonl,0.3534922304122628
+ham,Is there a cash machine near the station? I need 20 for the cab,0,ham_C.jsonl,0.309958635058704
+ham,Win or lose we are going for supper after the quiz tonight,0,ham_C.jsonl,0.3392617810104789
+ham,"pls call me, urgent but nothing bad, just need ur advice",0,ham_C.jsonl,0.48965598542709243
+ham,I handed in the leave form so i am off from the 12th to the 16th,0,ham_C.jsonl,0.22893099983314136
+ham,"Dont think i can make it, got a family dinner. Sorry",0,ham_C.jsonl,0.4354938471229653
+ham,"Bus fare is 2.40 now, it went up last week",0,ham_C.jsonl,0.20609325183566102
+ham,"My lecturer wants to see me at 11, wish me luck",0,ham_C.jsonl,0.2811160932743999
+ham,u at home? I am outside,0,ham_C.jsonl,0.4866539021277212
+ham,"Please txt me ur new address, i want to send u the birthday card",0,ham_C.jsonl,0.404287241130564
+ham,Can u ask ur boss if i can start on the 3rd instead of the 1st,0,ham_C.jsonl,0.358580646855863
+ham,Tmr bring ur own cup for the free coffee at the library event,0,ham_C.jsonl,0.41569526088037756
+ham,Thanks. I owe u one,0,ham_C.jsonl,0.43578566940924623
+ham,"Got ur voicemail, ill ring back in a bit",0,ham_C.jsonl,0.3170413864252558
+ham,"Dad says the football starts at 3 not 4, so leave early",0,ham_C.jsonl,0.2737710840892907
+ham,"im so tired after work, think i skip gym today",0,ham_C.jsonl,0.26523485610039677
+ham,Nana is feeling better and says thanks for the flowers,0,ham_C.jsonl,0.36637765896589336
+ham,"I cant open the attachment, can u send the slides again",0,ham_C.jsonl,0.30879922828894524
+ham,Let me know how much for the petrol and i will pay u back,0,ham_C.jsonl,0.3995500315968181
+ham,"We are meeting at Amy's at 8, bring a bottle if u want",0,ham_C.jsonl,0.34739169769936573
+ham,"Mine is the blue folder, u took the wrong one",0,ham_C.jsonl,0.3268967023340979
+ham,Dun be late for the group meeting again la,0,ham_C.jsonl,0.3501187803353425
+ham,"Doctor says i need to rest for 2 days, so no work till thursday",0,ham_C.jsonl,0.4260360443433011
+ham,"Aiyo the bus never come leh, I think I late for tutorial liao",0,ham_D.jsonl,0.23163584457898276
+ham,Can or not meet at the canteen after lab? I need to ask you about the report,0,ham_D.jsonl,0.30157680530923603
+ham,"Dun worry lah, the quiz not that hard one",0,ham_D.jsonl,0.22385340494911
+ham,You got bring your calculator meh? I forgot mine at hostel,0,ham_D.jsonl,0.3262444004461526
+ham,"Wah the queue at the food court so long, going to eat at the other one lor",0,ham_D.jsonl,0.25331118578970674
+ham,Later lunch can? I finish lecture at 12 only,0,ham_D.jsonl,0.42753444963535797
+ham,I dun think prof will extend the deadline leh,0,ham_D.jsonl,0.2064509549429029
+ham,"Ok lor, see you at the library at 3",0,ham_D.jsonl,0.5667405775656734
+ham,Eh you coming for the group meeting tonight or not,0,ham_D.jsonl,0.4324168768442005
+ham,"Walao I left my student card in the lecture hall, can help me check?",0,ham_D.jsonl,0.2612697392502863
+ham,"Not sure leh, maybe I go home first then decide",0,ham_D.jsonl,0.3100846303915239
+ham,"Alamak I overslept liao, tell the TA I coming in 20 min",0,ham_D.jsonl,0.2632429965208899
+ham,Can you save me a seat? I reach in 10 minutes,0,ham_D.jsonl,0.47041452203806494
+ham,You eat already or not? Mum cooked too much so come over lah,0,ham_D.jsonl,0.3263534654190428
+ham,Dun forget to submit the form by tomorrow ah,0,ham_D.jsonl,0.3199779492067438
+ham,"I think the project demo is at 2pm, not 3pm leh",0,ham_D.jsonl,0.31114237822427615
+ham,"Wah so cold in the lecture theatre, bring jacket",0,ham_D.jsonl,0.2959162252062042
+ham,Can lend me your notes for chapter 4 or not?,0,ham_D.jsonl,0.4947289022189072
+ham,"Ya I know lah, I will reply the email tonight",0,ham_D.jsonl,0.31639911117353176
+ham,"He say the meeting cancel liao, so we can go home early",0,ham_D.jsonl,0.32411114853247747
+ham,Where you now? I at the bus stop outside the mrt,0,ham_D.jsonl,0.3800520689704086
+ham,"Cannot make it tonight sorry, got family dinner",0,ham_D.jsonl,0.4559949539424692
+ham,"Ok la ok la, I buy the tickets for us then you pay me back",0,ham_D.jsonl,0.40310783080494056
+ham,"Eh the printing shop closed already, how now",0,ham_D.jsonl,0.3438322884204698
+ham,You sure meh? I thought exam is next week,0,ham_D.jsonl,0.3022407280509272
+ham,"Just reach home, so tired lor. Talk tomorrow ok",0,ham_D.jsonl,0.3946419011650452
+ham,Weekend you free or not? Maybe we can go cycling at East Coast,0,ham_D.jsonl,0.5011388006074462
+ham,"Dun play play, the assignment due at midnight leh",0,ham_D.jsonl,0.32650917197302615
+ham,"I am at level 3, where are you guys sitting",0,ham_D.jsonl,0.39946883809398787
+ham,Siao liao I forgot to bring my laptop charger,0,ham_D.jsonl,0.27697105634768954
+ham,Can you tell Jason to bring the projector cable,0,ham_D.jsonl,0.3376141745738391
+ham,Later I go your place study can? My room got no aircon,0,ham_D.jsonl,0.2777155777027052
+ham,"Thanks ah for helping me with the code, saved my life",0,ham_D.jsonl,0.27450625977048054
+ham,"The cai png stall at block B is so good, we go tomorrow",0,ham_D.jsonl,0.26371130546789634
+ham,"Nope, I dun have the slides. Maybe ask Mei Ling",0,ham_D.jsonl,0.28951539969524265
+ham,You want teh or kopi? I am at the drink stall now,0,ham_D.jsonl,0.20968182633303425
+ham,"Aiyah forget it lah, no need to buy me anything",0,ham_D.jsonl,0.32407844481776604
+ham,"Haha you so funny lah, cannot tahan",0,ham_D.jsonl,0.4356624143985146
+ham,"I stuck in the lift leh, the guard is helping me",0,ham_D.jsonl,0.2553530881936038
+ham,"Wait for me at the gate, I run over now",0,ham_D.jsonl,0.26668841860612336
+ham,"Okay can, I will tell the class rep for you",0,ham_D.jsonl,0.3777790161582118
+ham,"The test results out liao, check the portal",0,ham_D.jsonl,0.329211623005125
+ham,"Dun anyhow say lah, he might hear",0,ham_D.jsonl,0.23646306590504068
+ham,"Eh bro, your phone ring until my ears pain, pick up lah",0,ham_D.jsonl,0.3364748238871861
+ham,Is the lab session still on today or cancel?,0,ham_D.jsonl,0.2961232744390199
+ham,"I got two extra tickets for the movie, you and Wei want to go?",0,ham_D.jsonl,0.44741468062933976
+ham,Can help me carry this box up to the third floor lor,0,ham_D.jsonl,0.32242745004185486
+ham,"Paiseh, I reply you so late. My phone was on silent",0,ham_D.jsonl,0.38692862679578716
+ham,Cannot believe the cat sat on my keyboard and sent half my essay to the wrong file,0,ham_D.jsonl,0.2644999111535552
+ham,"Hor, remember to take your medicine after dinner ok",0,ham_D.jsonl,0.3913593563379175
+ham,"Ya la, I know I owe you ten dollars, I pay you tomorrow promise",0,ham_D.jsonl,0.28736771082127976
+ham,"I think the sign is on the left side, walk straight can see liao",0,ham_D.jsonl,0.2847194917860888
+ham,"Wah your presentation very steady leh, prof must be impressed",0,ham_D.jsonl,0.33916897798591944
+ham,"We meet at the void deck at 7, dun be late ah",0,ham_D.jsonl,0.2855120409367282
+ham,Can swap shift with me this Saturday or not?,0,ham_D.jsonl,0.37640967774967005
+ham,"Hello, I outside already, which door should I use",0,ham_D.jsonl,0.4911846275414502
+ham,"Eh I in the middle of lecture, later call you back ok",0,ham_D.jsonl,0.38032715047923027
+ham,"Today bus very jam, maybe 30 minutes more",0,ham_D.jsonl,0.3034673412823065
+ham,"My exam finish early, so I go back hostel sleep first",0,ham_D.jsonl,0.3037830880818214
+ham,"Just nice I saw your book at the bookstore, want me to buy for you?",0,ham_D.jsonl,0.28703678662203824
+ham,"Haiz, my laptop hang again. Dunno whether can finish the slides",0,ham_D.jsonl,0.2748881674822367
+ham,"Never mind lah, next time we try again",0,ham_D.jsonl,0.27594090215422473
+ham,Who is bringing the drinks for the BBQ ah,0,ham_D.jsonl,0.255258282247702
+ham,You want to go for supper after the movie? Prata shop open until 3am,0,ham_D.jsonl,0.2861058194644194
+ham,Ok I help you ask the lecturer on Monday,0,ham_D.jsonl,0.35230940682895473
+ham,Eh can you check your email? Prof sent the new timetable,0,ham_D.jsonl,0.3549866681841763
+ham,"I thought you said you reaching at 6 leh, now already 7",0,ham_D.jsonl,0.38066197296714094
+ham,Dun forget bring ic tomorrow for the lab,0,ham_D.jsonl,0.38226676885396293
+ham,"Eh sorry ah, I accidentally took your umbrella home",0,ham_D.jsonl,0.42250691632263176
+ham,"So happy liao, I finally pass my driving test",0,ham_D.jsonl,0.32748969312897164
+ham,Can you pass the water bottle I left on the table,0,ham_D.jsonl,0.27751363272922003
+ham,"Wah the rain so heavy, wait at the shelter first",0,ham_D.jsonl,0.26684439590127573
+ham,"Hello auntie, my mum asked me to pass this to you, I leave at your door ok",0,ham_D.jsonl,0.3294945428043716
+ham,"Go ahead and start the presentation, I join in a bit",0,ham_D.jsonl,0.2864594869706602
+ham,"Dinner tonight at 7 at Jurong, I book a table for six",0,ham_D.jsonl,0.3661302959896862
+ham,You know the answer to question 5? I keep getting a different number,0,ham_D.jsonl,0.4105674556228472
+ham,"Mate, running about ten minutes late, grab me a seat will you",0,ham_D.jsonl,0.2600148456172228
+ham,"Cheers for the lift this morning, saved me a fortune on the bus x",0,ham_D.jsonl,0.2915608089625505
+ham,"Ta very much for sorting that out, owe you a pint",0,ham_D.jsonl,0.3180013227648506
+ham,"Alright mate, are we still on for the match on Saturday?",0,ham_D.jsonl,0.34298583396670246
+ham,"Just got in, absolutely knackered. Chat tomorrow yeah x",0,ham_D.jsonl,0.3178868975520079
+ham,Fancy a cuppa later? Kettle's on at mine,0,ham_D.jsonl,0.3252954916903667
+ham,"Innit though, the weather has been rubbish all week",0,ham_D.jsonl,0.26301076603103235
+ham,"Nah mate, I'll pass on the pub tonight. Got an early start",0,ham_D.jsonl,0.3086907370803709
+ham,"See you in a bit, just nipping to Tesco for milk",0,ham_D.jsonl,0.3162532795869784
+ham,"Oi, did you remember to lock the back door this morning?",0,ham_D.jsonl,0.33921154763492845
+ham,"Cheers mate, speak soon x",0,ham_D.jsonl,0.29047121480480753
+ham,"Right, I'm at the station now. Which platform is it?",0,ham_D.jsonl,0.2602539449881483
+ham,"Love you loads, ring me when you get home x",0,ham_D.jsonl,0.39740076598415375
+ham,"Ta for the sandwich, it was lovely",0,ham_D.jsonl,0.23166386883797863
+ham,"Mum says dinner's at six so don't be late, and wipe your feet",0,ham_D.jsonl,0.24233689004062017
+ham,"You alright? Haven't heard from you in ages, give us a ring",0,ham_D.jsonl,0.3843512564984132
+ham,"Just left work, should be home by half six x",0,ham_D.jsonl,0.3003975381249716
+ham,"Bit of a nightmare on the M6, I'm stuck near Birmingham",0,ham_D.jsonl,0.19239749201468412
+ham,Can you get a loaf of bread on your way back? Cheers x,0,ham_D.jsonl,0.33883770979193656
+ham,"Going to be a bit late, train has been delayed again",0,ham_D.jsonl,0.29651886703376606
+ham,"Nice one mate, that's brilliant news",0,ham_D.jsonl,0.2294410090209819
+ham,"Gutted I missed your call, was in the shower. Ring me back x",0,ham_D.jsonl,0.3648678059158013
+ham,"Sunday roast at ours if you fancy it, mum's doing lamb",0,ham_D.jsonl,0.27562803550308274
+ham,"Saw your brother in town today, looked well",0,ham_D.jsonl,0.3033450913046738
+ham,"Thanks hun, you're a star. See you tomorrow x",0,ham_D.jsonl,0.32892592248787134
+ham,"Don't forget it's bin day tomorrow, can you put them out",0,ham_D.jsonl,0.3305158395556688
+ham,"Spot on, I'll meet you outside the cinema at eight",0,ham_D.jsonl,0.30553870743869915
+ham,"I'm stood outside, where are you? Can't see the car",0,ham_D.jsonl,0.3313762798083741
+ham,"Fair play, that was a cracking game last night",0,ham_D.jsonl,0.27347580740758715
+ham,Where did you park? I've walked round the whole car park twice,0,ham_D.jsonl,0.43505433675281646
+ham,"Cheers pal, I'll sort the money out on Friday",0,ham_D.jsonl,0.2523499687017916
+ham,"Just booked the taxi for 7, so be ready on time ok x",0,ham_D.jsonl,0.24945616214474634
+ham,"Oh blimey, I forgot it was your mum's birthday. Better get a card",0,ham_D.jsonl,0.327514025247537
+ham,"Mind how you go, text me when you get there x",0,ham_D.jsonl,0.386006733925103
+ham,"Had a nightmare day at work, fancy a takeaway tonight?",0,ham_D.jsonl,0.34274495263117344
+ham,"Lovely to see you yesterday, we must do it again soon x",0,ham_D.jsonl,0.3417084683163536
+ham,"Be there in five, put the kettle on will you",0,ham_D.jsonl,0.2885805276968333
+ham,You still up for bowling on Friday? Dave's coming too,0,ham_D.jsonl,0.3138028194237439
+ham,"Just seen your message, sorry. Phone was dead all afternoon",0,ham_D.jsonl,0.32660432343988294
+ham,Is it all right if I borrow your charger for tonight? Mine's died,0,ham_D.jsonl,0.3953541953625329
+ham,"Ta ra for now, back on Monday x",0,ham_D.jsonl,0.31571149586284486
+ham,Fish and chips tonight? I'll pick them up on my way,0,ham_D.jsonl,0.4275767692677019
+ham,"Cheers for having us over, the kids had a brilliant time x",0,ham_D.jsonl,0.2914418791111736
+ham,"Can't believe how cold it is up north, I need a proper coat",0,ham_D.jsonl,0.320796611912437
+ham,"Pick up the dry cleaning on your way home, would you?",0,ham_D.jsonl,0.38069514250568853
+ham,"Safe journey mate, text when you land",0,ham_D.jsonl,0.2519605484441794
+ham,"Morning, just checking you're up. Work starts at nine remember",0,ham_D.jsonl,0.3743052940122064
+ham,"Don't worry about the washing up, I'll do it when I get back x",0,ham_D.jsonl,0.32764266092437794
+ham,"Night night, sleep tight, see you in the morning xx",0,ham_D.jsonl,0.6757490614905234
+ham,"Honestly mate, that was the best curry I have had in years",0,ham_D.jsonl,0.2575261489011464
+ham,"The match was cancelled because of the rain, so we're off to the pub instead",0,ham_D.jsonl,0.3083629905839094
+ham,"Oi oi, are you coming to Sarah's do on Saturday or not?",0,ham_D.jsonl,0.32406090676455596
+ham,"Hiya, just wondering if you got my parcel. Posted it Tuesday x",0,ham_D.jsonl,0.3063058995774534
+ham,"Cheers love, I'll have a look at the paperwork tonight",0,ham_D.jsonl,0.3124494446491971
+ham,"Good morning Mr Tan, I am writing to let you know I will be absent from class tomorrow due to a medical appointment.",0,ham_D.jsonl,0.3008320869297639
+ham,"Dear Mrs Lim, thank you for your guidance on my essay. I will revise it and send it by Friday.",0,ham_D.jsonl,0.31776677054545177
+ham,"Hello, this is Anna from number 12. Could you please let me know when the repairs on the water heater will be done?",0,ham_D.jsonl,0.35794834928462005
+ham,"Good afternoon Professor, may I come to see you during your office hours on Thursday to discuss my project?",0,ham_D.jsonl,0.3069871363907569
+ham,"Hi Mr Hughes, the rent has been transferred this morning. Please confirm once it has arrived.",0,ham_D.jsonl,0.3150572256132077
+ham,"Dear Aunt Mary, thank you very much for the lovely scarf. It fits perfectly and I have worn it every day.",0,ham_D.jsonl,0.2925371548132732
+ham,"Good morning, I will be a few minutes late for the meeting. Please start without me.",0,ham_D.jsonl,0.3748314090171508
+ham,"Hello Dr Wong, I am sorry to trouble you, but could you extend the deadline by one day? I have been unwell.",0,ham_D.jsonl,0.2745784518315182
+ham,"Hi, please find my report in your email. Let me know if any changes are needed.",0,ham_D.jsonl,0.3512703008735744
+ham,"Dear Mr Patel, I would like to arrange a time to view the flat. Are you free on Saturday morning?",0,ham_D.jsonl,0.269100942985627
+ham,Thank you for your time today. I really appreciated the opportunity to discuss the position.,0,ham_D.jsonl,0.3988822565891988
+ham,"Good evening, I just wanted to confirm our meeting at 10am tomorrow in the main office.",0,ham_D.jsonl,0.3080352568427613
+ham,"Dear Uncle Raj, we are looking forward to seeing you at the wedding next month. Please let us know your arrival time.",0,ham_D.jsonl,0.2850343417184487
+ham,"Hello, the boiler in my flat has stopped working again. Could someone come and look at it please?",0,ham_D.jsonl,0.25125391709625766
+ham,"Good morning Miss Chen, I have left the assignment on your desk. Thank you for the extra time.",0,ham_D.jsonl,0.2940942248084931
+ham,"Hi Mr Clark, I will pick up the keys on Monday at five. Thanks for your patience.",0,ham_D.jsonl,0.29861537892664924
+ham,Please be reminded that the staff meeting has been moved to Wednesday at 2pm in room 204.,0,ham_D.jsonl,0.35495167438856084
+ham,"Dear Grandma, I hope you are keeping well. We will visit on Sunday after church.",0,ham_D.jsonl,0.25343562795385144
+ham,"Hello Mrs Davies, I am writing to confirm my son will attend the school trip next week.",0,ham_D.jsonl,0.24783999503348114
+ham,"Good afternoon, could you please resend the document? The attachment did not open on my phone.",0,ham_D.jsonl,0.2977902336486711
+ham,"Thank you for the invitation, I would be delighted to attend the dinner on the fourteenth.",0,ham_D.jsonl,0.26687509639318596
+ham,"Hi Sir, I am at the lobby now. Please let me know when you are ready to meet.",0,ham_D.jsonl,0.4944551439351812
+ham,"Dear colleague, I am out of the office until Tuesday. For urgent matters please call Peter.",0,ham_D.jsonl,0.2741727853048828
+ham,Apologies for the late reply. I have checked the schedule and Thursday works well for me.,0,ham_D.jsonl,0.29766145251700565
+ham,"Hello Professor, I would like to inquire about the recommendation letter. Is there anything I should prepare?",0,ham_D.jsonl,0.2643678668831047
+ham,"Good morning landlord, the neighbours were making a lot of noise last night. Could you advise me what to do?",0,ham_D.jsonl,0.268034455654851
+ham,"Hi Dad, I got the money, thank you. I will pay for my books today.",0,ham_D.jsonl,0.32908862855819176
+ham,"Hello, just a reminder that the tutor session on Friday starts at 4pm sharp.",0,ham_D.jsonl,0.23383565194706463
+ham,"Dear Mr Ong, I will submit the signed forms by Wednesday. Thank you for your help.",0,ham_D.jsonl,0.369811336488856
+ham,"Excuse me, I think you may have left your wallet at the cafe this afternoon. I have kept it safe for you.",0,ham_D.jsonl,0.3313676441877517
+ham,"Hello, I am your new neighbour in flat 5. Please drop by anytime for a cup of tea.",0,ham_D.jsonl,0.3180088853648117
+ham,"Good afternoon, I am sorry to say I cannot attend the seminar. Could you share the notes afterwards?",0,ham_D.jsonl,0.3688558936021929
+ham,"Dear Dr Singh, I am grateful for the feedback on my thesis. I will work on the changes this week.",0,ham_D.jsonl,0.24436249714112576
+ham,"Hi team, the client call is at 11. Please join five minutes early so we can test the connection.",0,ham_D.jsonl,0.26296660830333196
+ham,"Hello Auntie Jean, thank you for taking care of my cat while I was away. I will bring some cake round on Sunday.",0,ham_D.jsonl,0.23745194337784678
+ham,"Mr Lee, the plumber says he can come between nine and noon. Will someone be home?",0,ham_D.jsonl,0.3167926110737694
+ham,"Good morning, my train has been cancelled and I will arrive an hour late. I am very sorry for the inconvenience.",0,ham_D.jsonl,0.3815189113824367
+ham,Thanks for letting me know. I will update the schedule and send it round this afternoon.,0,ham_D.jsonl,0.3148974131688571
+ham,"Dear Ms Roberts, I hope this finds you well. I would like to ask about the next piano lesson.",0,ham_D.jsonl,0.26871242029880615
+ham,"Hi Prof, the lab results are attached. I would appreciate any comments you might have.",0,ham_D.jsonl,0.3114425327524608
+ham,I am so sorry to hear about your loss. Thinking of you and your family at this difficult time.,0,ham_D.jsonl,0.4027415950782515
+ham,"Get well soon, we all miss you at work. Take all the time you need to rest.",0,ham_D.jsonl,0.4456561498597445
+ham,"Good luck for your exam tomorrow, you have worked so hard and I know you will do great.",0,ham_D.jsonl,0.3223327289692496
+ham,Happy birthday! Hope you have a wonderful day with family and friends. Lots of love x,0,ham_D.jsonl,0.4169197683011283
+ham,I'm really sorry about what I said earlier. I didn't mean it and I hope we can talk.,0,ham_D.jsonl,0.3217760397192985
+ham,Just heard about your grandad. I am so sorry. Call me if you want to talk or just need company.,0,ham_D.jsonl,0.3249407324548694
+ham,Wishing you a very happy birthday. May this year bring you lots of joy and good health.,0,ham_D.jsonl,0.4713817542000137
+ham,Hope the operation goes well today. We are all thinking of you and praying for a quick recovery.,0,ham_D.jsonl,0.32079593718334964
+ham,Congratulations on the new baby! So happy for you both. Cannot wait to meet the little one.,0,ham_D.jsonl,0.33710912015903177
+ham,"I'm so proud of you for getting through that interview. Whatever happens, you did your best.",0,ham_D.jsonl,0.38195646632377056
+ham,"Sorry I forgot your birthday yesterday, I feel terrible. Let me make it up to you with dinner.",0,ham_D.jsonl,0.3643354476890825
+ham,Sending hugs your way. I know the last few weeks have been really hard on you.,0,ham_D.jsonl,0.2866946593533925
+ham,Thinking of you today. I know it's the anniversary and I'm here if you need anything.,0,ham_D.jsonl,0.3472338352061193
+ham,"Happy birthday bro! Do not drink too much tonight, remember we have class tomorrow.",0,ham_D.jsonl,0.40256709374791844
+ham,Please give my condolences to your mum. Your dad was such a kind man.,0,ham_D.jsonl,0.2797606090756143
+ham,"Good luck at the audition today, break a leg! Text me after.",0,ham_D.jsonl,0.21491156991728283
+ham,Hope you feel better soon. I left some soup outside your door.,0,ham_D.jsonl,0.3333421409243506
+ham,Congrats on your graduation! Your parents must be so proud. I am too.,0,ham_D.jsonl,0.24827547645273443
+ham,I am sorry for being so distant lately. Things have been tough but you are always in my thoughts.,0,ham_D.jsonl,0.323496092070748
+ham,Merry Christmas to you and the family. Wishing you peace and happiness for the new year.,0,ham_D.jsonl,0.5058833631555666
+ham,Happy anniversary to the two of you. Here is to many more years together.,0,ham_D.jsonl,0.33297632594093274
+ham,"Sorry to hear the interview did not work out. Their loss, something better will come along.",0,ham_D.jsonl,0.3315474997969782
+ham,Just wanted to say thank you for being there for me last week. It meant more than you know.,0,ham_D.jsonl,0.38259069491088454
+ham,Best of luck with the move tomorrow. Let me know if you need extra hands.,0,ham_D.jsonl,0.2992501285415209
+ham,"Hope the exams go smoothly, just stay calm and take a deep breath. You are ready.",0,ham_D.jsonl,0.27618139523804386
+ham,Happy Chinese New Year! Wishing you good health and prosperity. Come visit us when you can.,0,ham_D.jsonl,0.3910825935898112
+ham,Happy Mother's Day mum. Thank you for everything you do. Love you so much.,0,ham_D.jsonl,0.34504606423619005
+ham,"So sorry I missed your call. I was at the hospital with my mum. She is ok now, just a check up.",0,ham_D.jsonl,0.38028427883800786
+ham,"Big hug, I know how much you loved your dog. He had a happy life with you.",0,ham_D.jsonl,0.379445708780788
+ham,"Congratulations on the promotion, well deserved! Drinks are on me when we meet.",0,ham_D.jsonl,0.32964604511922985
+ham,"Hope you get through today ok. Whenever you want to talk, I'm here, even at 3am.",0,ham_D.jsonl,0.2715208256361667
+ham,I am really sorry I cannot make it to the funeral. Please accept my deepest sympathy.,0,ham_D.jsonl,0.27275151151838467
+ham,Good luck with your driving test this afternoon. Stay calm and check your mirrors!,0,ham_D.jsonl,0.29823991271144623
+ham,"Happy birthday to my favourite cousin. Have the best day, you deserve it.",0,ham_D.jsonl,0.4453874436474282
+ham,Hope your fever goes down soon. Drink lots of water and get some sleep.,0,ham_D.jsonl,0.36225896303282534
+ham,Thank you so much for the card. It made me smile after a really rough day.,0,ham_D.jsonl,0.30798462372623875
+ham,"I have been thinking about you all day. Please text me when you can, I just want to know you're ok.",0,ham_D.jsonl,0.44720188996162247
+ham,"Praying for a good outcome with the results. Whatever happens, we are with you.",0,ham_D.jsonl,0.3418515267961155
+ham,Happy Deepavali to you and your family. May your home be filled with light and joy.,0,ham_D.jsonl,0.32620798868559386
+ham,Happy Eid Mubarak! Wishing you and your family a blessed celebration.,0,ham_D.jsonl,0.4039795668786069
+ham,Sorry about the mess I left in the kitchen. I will clean it up first thing when I get back.,0,ham_D.jsonl,0.3577165326755515
+ham,"Hang in there, it will get better. You are stronger than you think.",0,ham_D.jsonl,0.31992866954090426
+ham,"So I went to the shop to get some eggs for the cake and the shop was closed, then I walked to the other one and it started to rain, so I just came home and I am making toast instead.",0,ham_D.jsonl,0.336799549104999
+ham,"Just wanted to tell you that I saw your sister at the market today and she looked really well, she said she's thinking of coming up to visit in the spring so maybe we can all go out for dinner",0,ham_D.jsonl,0.32544835971192576
+ham,Honestly I don't know what to do about the flat. The landlord wants to raise the rent but the heating hasn't worked properly all winter. Might ring the council tomorrow and ask what we can do.,0,ham_D.jsonl,0.3818585006218902
+ham,"Guess what, I finally finished my dissertation at four this morning and I slept through my alarm. Woke up at one and the cleaner was already in my room. So embarrassing!",0,ham_D.jsonl,0.31681236779854166
+ham,"Today was such a long day. Meetings from nine until five, then the bus broke down and I had to walk half an hour in the rain. Going to have a hot bath and go straight to bed.",0,ham_D.jsonl,0.2755814759602737
+ham,Mum called and said the plumber is coming tomorrow morning so can you be home from nine to twelve? If not I will ask Mrs Brown next door to let him in.,0,ham_D.jsonl,0.394555228009633
+ham,"I went to see the new place with Jenny yesterday and it's nice but it's a bit far from the station. Rent is ok though. We can talk about it when you come back on Friday, I'll tell you everything.",0,ham_D.jsonl,0.32257459258187254
+ham,"We got to the hotel and the room has a lovely view of the sea but the wifi is useless. Kids are happy though, they've been in the pool all afternoon. Will send photos when we can.",0,ham_D.jsonl,0.29921388193065523
+ham,"So the lecturer gave us back the essays today and I got a B plus! I was sure I'd failed it. Going to treat myself to bubble tea after class, you want one?",0,ham_D.jsonl,0.24515297540506745
+ham,"Hey, sorry I've been rubbish at replying. Work has been mental and I've been trying to finish the garden before the weather turns. Let's catch up properly this weekend, I miss you.",0,ham_D.jsonl,0.37195273886831337
+ham,"Did you manage to speak to the doctor about your back? My uncle had the same thing and the physio really helped him, so maybe ask about that when you go.",0,ham_D.jsonl,0.3035101757465142
+ham,"We reached Penang and the food here is amazing, I have already had three plates of char kway teow. Granny wants to go to the temple tomorrow morning, then we drive to Ipoh in the afternoon.",0,ham_D.jsonl,0.29889613350379335
+ham,"Just popped into the library and they have all the books on your list. I took the first two out for you, so no need to rush. Pick them up whenever you are free.",0,ham_D.jsonl,0.38889851475795373
+ham,"Tell your dad thank you for the fish he brought, we had it for dinner and it was delicious. Mum says to come over for tea soon, she has been asking when you will visit.",0,ham_D.jsonl,0.2989327265912736
+ham,"I don't think I can make the study group tonight, my head is killing me and I think I am coming down with something. Could someone take notes for me and I will catch up tomorrow?",0,ham_D.jsonl,0.36737066439184246
+ham,"Hello from the airport! The flight is delayed by two hours so I am just sitting here with a coffee reading. I should be at the hotel by midnight, don't wait up for me.",0,ham_D.jsonl,0.31285380886375586
+ham,"We have decided to hold the party in the garden if the weather is good, and in the hall if it rains. Bring a jumper just in case, and tell your brother he can bring his guitar.",0,ham_D.jsonl,0.33217394784717275
+ham,"Funny story, I tried to cook your granny's recipe tonight and the whole kitchen smelled of burnt onions. The smoke alarm went off twice and the neighbour came to check on me.",0,ham_D.jsonl,0.26459941816953275
+ham,"Hi, it's Ben. I've moved to a new number so please save this one. Hope you are well and the family too. Let's meet up when I'm back in town next month.",0,ham_D.jsonl,0.29426119502656584
+ham,How is revision going? I'm on chapter six and my brain has turned to soup. Fancy a break at the cafe tomorrow afternoon for an hour or so?,0,ham_D.jsonl,0.22391340238847288
+ham,"Phew, just handed in my final project. Four months of work done and I can't feel my hands. I will sleep until Sunday and then I'm all yours, let's celebrate.",0,ham_D.jsonl,0.2955359363603233
+ham,"Hey dude, are you still using the guitar amp? My band needs one for Saturday and ours just broke. I can pick it up tonight and bring it back Sunday.",0,ham_D.jsonl,0.2912578735482605
+ham,"Got the results of my scan today and everything is fine, thank goodness. The doctor said to just keep resting for another week. Thanks for all your messages, they really helped.",0,ham_D.jsonl,0.3166081257972739
+ham,Where are you? I've been standing at the entrance for twenty minutes. If you can't make it just let me know and I'll go in and find the others.,0,ham_D.jsonl,0.3092762734335492
+ham,"My flight lands at 6.40 on Thursday. Dad said he will pick me up so no need to come. See you at home for dinner, save me some of that stew.",0,ham_D.jsonl,0.3147641533480164
+ham,"Nothing much going on, just watching a film with the cat and eating toast. How about you? Is the new flat sorted yet or is it still full of boxes?",0,ham_D.jsonl,0.2840414300168449
+ham,Can you remind me what time the dentist is on Tuesday? I wrote it down but now I can't find the paper anywhere.,0,ham_D.jsonl,0.3070883585349159
+ham,"Mrs Wong asked if we could swap the cooking duty next week because she has to go see her daughter in Johor. I said fine, hope that's ok with you too.",0,ham_D.jsonl,0.2360095771697739
+ham,Bumped into your old teacher on the train today. She remembered you and said you were one of her best students. Thought you'd like to hear that.,0,ham_D.jsonl,0.32313989707789365
+ham,"I've booked us the table for Saturday at seven. Wear something nice, it's a proper restaurant. Don't tell mum, I want it to be a surprise for her birthday.",0,ham_D.jsonl,0.2696867600396025
+ham,"Ok so the plan is we meet at the bus stop, take the 5.15 to town, then walk to the theatre. If anyone is late we will wait ten minutes and then go in.",0,ham_D.jsonl,0.3002095997355607
+ham,"The kids are fast asleep finally. Long day at the zoo, they were exhausted. Let me know when you're nearly home and I will warm up your dinner.",0,ham_D.jsonl,0.2965535549192136
+ham,"Hey, quick question, do you still have that blue folder I lent you? I need the notes inside for tomorrow's meeting.",0,ham_D.jsonl,0.38090355874277937
+ham,Is it okay if I come a bit later tomorrow? I have to drop my brother at school first. I will stay behind to make up the time.,0,ham_D.jsonl,0.31168265787430677
+ham,"The cat is at the vet and the vet said she'll be fine, just needs a few days of rest and some medicine. I will bring her home tonight.",0,ham_D.jsonl,0.3005357259643419
+ham,"Hope the interview went well! Call me when you are out, I want to hear everything. Dinner is on me whatever the result.",0,ham_D.jsonl,0.39687128385177545
+ham,"Did you watch the football last night? What a goal in the last minute, I nearly fell off the sofa. Dad was jumping around the whole room.",0,ham_D.jsonl,0.2771460226164803
+ham,"I really enjoyed the walk today, the hills were lovely and the weather held out. Thanks for suggesting it. Same time next month?",0,ham_D.jsonl,0.253515484529273
+ham,I'll be at my sister's from Friday so just call the landline if you need me. She's got terrible signal there.,0,ham_D.jsonl,0.2415692372601689
+ham,"I just had the best lunch ever, grandma's chicken rice. You must come over this weekend, she's asking about you every day.",0,ham_D.jsonl,0.2781007607422166
+ham,"Please call when you can. Nothing urgent, just want to ask about the family trip in June.",0,ham_D.jsonl,0.30075043244706495
+ham,"I'll text you the address in a minute. It's the blue door at the end of the road, just ring the bell twice.",0,ham_D.jsonl,0.3319014769835961
+ham,"Forgot to tell you, the tuition centre is closed on Monday because of the public holiday. Revision class is moved to Tuesday.",0,ham_D.jsonl,0.29474534066882546
+ham,Not sure if I should accept the job offer. The pay is better but it's an hour away. Could we talk about it tonight when you finish work?,0,ham_D.jsonl,0.35268422951366185
+ham,My phone fell in the sink this morning so I am borrowing Ellie's. Save this number for now until I get a new one.,0,ham_D.jsonl,0.3043817282023733
+ham,"Had a lovely time at yours last night, thanks again. Sorry I stayed so late, it was just so nice to catch up.",0,ham_D.jsonl,0.31750337667505335
+ham,"Hey, are you at the gym today? I might go at six if you're going, I need someone to make me do the last set.",0,ham_D.jsonl,0.2911049603979417
+ham,"We are off to the beach for the weekend, back Sunday night. If anything comes up with the flat, call Mum.",0,ham_D.jsonl,0.24953936439747978
+ham,"The package arrived this morning, thanks so much. The jumper fits perfectly and the colour is lovely.",0,ham_D.jsonl,0.24678448757397245
+ham,"Quick update, the dentist said no cavities! I was dreading it all week. Celebrating with a milkshake, want to join?",0,ham_D.jsonl,0.262021164708595
+ham,Remember to bring your passport tomorrow. We leave the house at five so set your alarm for four thirty.,0,ham_D.jsonl,0.2626821323670944
+ham,"Good morning! Hope you slept well. I made your favourite porridge, it's waiting on the table.",0,ham_D.jsonl,0.3284805838592569
+ham,Dunno why but the printer in the lab is not working again. I'll email the file to you and you print at home can?,0,ham_D.jsonl,0.28058399277688684
+ham,"Thanks for coming to my recital, it meant a lot to see you in the front row. Dinner next week, my treat.",0,ham_D.jsonl,0.27197905156664165
+ham,"Honestly the movie was so-so lah, the first half was good but the ending very blur. Still, the popcorn was nice.",0,ham_D.jsonl,0.3046320595714495
+ham,Where we meeting later ah? I thought the plan is Orchard but Kai said Bugis. Pls confirm so I dun go wrong place.,0,ham_D.jsonl,0.26578393259478317
+ham,"The professor said the final is open book, so no need to memorise everything. Still must study la, dun slack.",0,ham_D.jsonl,0.22810506605712122
+ham,Wah you really went to queue for that new bubble tea for two hours? Crazy lah you. Was it worth it?,0,ham_D.jsonl,0.21620856530457125
+ham,"Bring a sweater for the movie, the aircon in that cinema is like Antarctica leh.",0,ham_D.jsonl,0.26094038125907715
+ham,"My CCA training ends at 6, then I go straight to your place. Save me some of the kaya toast if got.",0,ham_D.jsonl,0.2876054822854176
+ham,"Ya I know the bus fare increased. So expensive now leh, I might just cycle to school.",0,ham_D.jsonl,0.2733419511052661
+ham,"Dun stress lah, you will do fine. Just sleep early tonight and eat a proper breakfast tomorrow.",0,ham_D.jsonl,0.32967651687028654
+ham,"Mum asked whether you want to join us for reunion dinner. She cooked loads, cannot finish one.",0,ham_D.jsonl,0.28389216182879984
+ham,"Sorry I miss your call just now, I was in the shower. Anything urgent?",0,ham_D.jsonl,0.44989167456235013
+ham,"Eh the hawker centre near my house got new char siew rice stall, very nice. Next time I bring you.",0,ham_D.jsonl,0.28394193813470375
+ham,I reach the lab liao but nobody here. Are we meeting at B2 or the other room?,0,ham_D.jsonl,0.3266634264720583
+ham,"Wah today so hot sia, I think my phone also overheat. See you at the mall later, let's sit inside with aircon.",0,ham_D.jsonl,0.2377567446949619
+ham,"Thanks for passing me the notes, the handwriting a bit messy but I can still read lah. I owe you teh tarik.",0,ham_D.jsonl,0.2636019210579756
+ham,"I just submitted my assignment, 5 minutes before the deadline. Heart attack lor. Never doing that again.",0,ham_D.jsonl,0.23594253805153864
+ham,"So did you manage to book the badminton court? If cannot, we play at the void deck then.",0,ham_D.jsonl,0.33057678065373103
+ham,Remind me to call my grandma tonight ah. She asked whether I want to follow her to the temple on Sunday.,0,ham_D.jsonl,0.3014711812820209
+ham,"Aiya, the lift is spoilt again, now I have to climb 12 floors. Tell Mum I will be late for dinner.",0,ham_D.jsonl,0.2547365246347168
+ham,"Good luck for your presentation later! Dun be nervous, just talk slowly like we practised.",0,ham_D.jsonl,0.2562802264014321
+ham,"You got extra charger or not? My phone is 3 percent only, dying liao.",0,ham_D.jsonl,0.29876549095981664
+ham,"I bought extra bread for you, put in the fridge ok. Heat it up before eating.",0,ham_D.jsonl,0.2698344250617878
+ham,"Everyone is waiting at the lobby, you coming down or not? The bus leaves in ten minutes.",0,ham_D.jsonl,0.34914139850541315
+ham,"Haha I laughed so hard at your joke just now, my mum thought I was crazy. Share it with the group chat lah.",0,ham_D.jsonl,0.2606813939996074
+ham,"The result day is on Friday morning, I am so nervous liao. Pray hard for me ok.",0,ham_D.jsonl,0.30488402592686215
+ham,"Hi, this is Mr Goh from the tuition centre. Your lesson tomorrow is moved to 5pm, please let your parents know.",0,ham_D.jsonl,0.22884900977015732
+ham,"Hello, I'm calling about the bike you left at the shop. It is ready for collection anytime before 6pm.",0,ham_D.jsonl,0.25788692262353097
+ham,"Hi love, I'm running a bit behind at the office. Could you collect the kids? I'll be home by seven.",0,ham_D.jsonl,0.280620872190201
+ham,"Hey, just checking the babysitter is booked for Saturday? We need to leave by half past six for the wedding.",0,ham_D.jsonl,0.24352353716328926
+ham,"Morning all, please remember to hand in your timesheets before Friday lunchtime. Thanks.",0,ham_D.jsonl,0.38219226003031515
+ham,"Dad, the car is making a funny noise again. Do you think you can look at it this weekend?",0,ham_D.jsonl,0.314861434052253
+ham,"Just a heads up, the lift will be out of order tomorrow. Please use the stairs and sorry for the trouble.",0,ham_D.jsonl,0.2986080913261195
+ham,"Hi Kate, thanks for lending me the drill. I'll drop it back round on Saturday morning if you're in.",0,ham_D.jsonl,0.3028980173604088
+ham,"Mate, I think I left my keys at yours. Can you have a look on the sofa please? Panicking a bit here.",0,ham_D.jsonl,0.30392282415629035
+ham,Congrats to you both on the engagement! Absolutely over the moon for you. When do we get to celebrate?,0,ham_D.jsonl,0.29141679792723096
+ham,"Sorry, I am going to have to cancel dinner tonight. The baby has a temperature and I don't want to leave her.",0,ham_D.jsonl,0.31259299150049524
+ham,"Oh no, that sounds awful. I hope you are feeling a bit better today. Shout if you need me to bring anything.",0,ham_D.jsonl,0.34201579319090064
+ham,"Thanks for helping me move at the weekend. Couldn't have done it without you, pizza and beer on me next time.",0,ham_D.jsonl,0.36033695850083014
+ham,"Is the meeting at 2 or 3? Different people are telling me different things, please can you confirm.",0,ham_D.jsonl,0.3887645602628421
+ham,My exams are finished! No more revision for a whole month. Come out tonight and let's do something fun.,0,ham_D.jsonl,0.38737180736509275
+ham,"I'm outside the school. Your teacher said you had a sore tummy so I'm taking you home, come to the front desk.",0,ham_D.jsonl,0.2956304843930571
+ham,Hope you are settling in OK at the new school. It's always hard at first. Text me if you need a chat.,0,ham_D.jsonl,0.3886654673962501
+ham,I'm going to be at the coffee shop on the corner from ten if you want to go over your notes before class.,0,ham_D.jsonl,0.33582689449618147
+ham,The film starts at 8.15 so we need to leave by 7.30 to get parking. Ring me when you are leaving.,0,ham_D.jsonl,0.3325378637309568
+ham,Well done on winning the match today! Your father and I are so proud. Fish and chips on us tonight.,0,ham_D.jsonl,0.2349847223590325
+ham,"Hi, sorry to bother you. The parcel for flat 3 was left at my door. Pop round when you can to collect it.",0,ham_D.jsonl,0.25789696018750874
+ham,Heard the news about your promotion and I'm thrilled for you. Let me take you for a drink to celebrate.,0,ham_D.jsonl,0.2827867064405955
+ham,"I'm so sorry about the cancelled trip. I know you were really looking forward to it. We'll plan another one soon, I promise.",0,ham_D.jsonl,0.29936909468916134
+ham,"Lecture's been moved to the big hall in the east building, same time as before. Pass it on.",0,ham_D.jsonl,0.23406889572582654
+ham,"Don't forget to feed the fish while I'm away. A pinch of food in the morning only, don't overdo it.",0,ham_D.jsonl,0.2871116846049105
+ham,"Thanks for the recipe, it turned out brilliant. The whole family had seconds, even my fussy brother.",0,ham_D.jsonl,0.3593967486882307
+ham,"Pls tell your sister the rehearsal is on Thursday at 4 in the music room, and bring her violin.",0,ham_D.jsonl,0.29740482045372
+ham,"Lost my wallet on the bus, going to the lost property office tomorrow. Hope they have it. Not looking forward to cancelling my cards.",0,ham_D.jsonl,0.3183384923888843
+ham,All the best for your new job on Monday! Be yourself and ask lots of questions. Let me know how the first day goes.,0,ham_D.jsonl,0.33775746639828885
+ham,"Remember we are visiting Gran on Sunday. Please bring the photo album, she's been asking to see it.",0,ham_D.jsonl,0.3146667540639697
+ham,"Morning sunshine, don't forget your packed lunch is on the counter. Have a good day at school, love Mum x",0,ham_D.jsonl,0.29097029771035526
+ham,It's snowing here! The kids are building a snowman in the garden and I'm making hot chocolate. Wish you were here.,0,ham_D.jsonl,0.44433623058517324
+ham,Can we move our coffee to Thursday? Something has come up at work. So sorry for the late notice.,0,ham_D.jsonl,0.32032808296221144
+ham,Just thought I'd check in and see how the new puppy is. Has she stopped chewing the furniture yet?,0,ham_D.jsonl,0.3176700961377629
+ham,"The seminar was fascinating, I took loads of notes. I'll send you a summary tonight since you missed it.",0,ham_D.jsonl,0.215470586779024
+ham,"Your essay was really good, I especially liked the part about the industrial revolution. Well done, mate.",0,ham_D.jsonl,0.2608730044544576
+ham,"Hey, can you water my plants on Wednesday? The spare key is under the blue pot. Thanks a million.",0,ham_D.jsonl,0.330836806170305
+ham,"I'm at the dentist waiting room, bored out of my mind. They only have magazines about golf. Send me something funny.",0,ham_D.jsonl,0.2432096180640105
+ham,"Meeting went well, they liked the proposal. I'll tell you more over dinner, I am starving.",0,ham_D.jsonl,0.29583842042092423
+ham,Sorry for the short notice but can you cover my shift on Sunday? My cousin is visiting from Australia.,0,ham_D.jsonl,0.2242978669984012
+ham,We made it to the top! The view is incredible. Legs are like jelly though. Heading back down for lunch now.,0,ham_D.jsonl,0.2407469737221636
+ham,How was your first day back at school? Hope your classmates were kind. Tell me all about it when I get home.,0,ham_D.jsonl,0.3428657238778694
+ham,Thank you for the flowers. They are beautiful and they brightened up my whole week. You are too kind.,0,ham_D.jsonl,0.3037610914877335
+ham,Please come early on Saturday to help set up. Chairs need moving and the banner needs to go up before noon.,0,ham_D.jsonl,0.3549700744982853
+ham,"The train is packed so I'm standing the whole way, and someone's got a huge suitcase blocking the door. Fun times.",0,ham_D.jsonl,0.22674325442736928
+ham,"Hi, are you coming to the reunion next week? We are trying to book the restaurant, so I need a final number by Friday.",0,ham_D.jsonl,0.35032465995923706
+ham,"Our neighbour is asking whether we can take in her parcels while she's away. I said yes, hope that's alright with you.",0,ham_D.jsonl,0.2643132768994391
+ham,"Aww thanks, that was so thoughtful of you. I really needed that today. Speak soon x",0,ham_D.jsonl,0.3178168649899707
+ham,I borrowed your jacket last night and left it at Tom's. I will fetch it tomorrow and drop it back to you after lecture.,0,ham_D.jsonl,0.38379272088096367
+ham,Mum's feeling much better today. The doctor says she can go home on Friday if the tests are clear. Thanks for asking.,0,ham_D.jsonl,0.36737837570119325
+ham,Be careful driving back in this fog. Text me when you arrive so I know you got in safe.,0,ham_D.jsonl,0.3986237076725938
+ham,Please remind Jamie that the swimming lesson is cancelled this week. The pool is closed for cleaning.,0,ham_D.jsonl,0.3423390002615975
+ham,What time does the shop close today? I need to pick up a birthday gift before I come over.,0,ham_D.jsonl,0.34639795495445275
+ham,"The roof leak has finally been fixed, no more buckets all over the hallway. Come round whenever, the kettle is on.",0,ham_D.jsonl,0.2662769663500082
+ham,"Amazing to see the whole family together at the weekend. Thank you for hosting, the food was incredible.",0,ham_D.jsonl,0.29616203870256447
+ham,"I hope the move went smoothly. If you need a hand unpacking, just shout, I'm free all day Sunday.",0,ham_D.jsonl,0.30293262311244584
+ham,Do you want to share a taxi from the airport? I land at 9 and heading to the city centre as well.,0,ham_D.jsonl,0.2633088655884219
+ham,Surprise! I'm in town for the night. Any chance you're free for a quick drink after work?,0,ham_D.jsonl,0.399799604227556
+ham,Lol the dog just ate my sandwich off the counter and then looked at me like it was my fault.,0,ham_D.jsonl,0.27030180407548016
+ham,"The tutor said we've got an extra week for the report, so we can relax a little. Still, let's start early.",0,ham_D.jsonl,0.2740262478651453
+ham,Just a quick note to say I enjoyed meeting you yesterday. Please give my regards to your parents.,0,ham_D.jsonl,0.3173621391543937
+ham,"Got your message, thank you. I'll look at the figures this evening and call you before ten.",0,ham_D.jsonl,0.3335352080411196
+ham,It was a pleasure working with you this term. Wishing you all the best for the holidays and the new year.,0,ham_D.jsonl,0.33765018737169367
+ham,My little cousin lost her first tooth today and she is so proud. She wants to know if the tooth fairy has to pay tax.,0,ham_D.jsonl,0.29501363070154296
+ham,"I'm making pancakes for breakfast tomorrow, come over at nine if you fancy some. Bring your appetite.",0,ham_D.jsonl,0.24212181837244792
+ham,"Sorry, wrong number earlier! I meant to text my friend Raj. Hope I didn't confuse you too much.",0,ham_D.jsonl,0.3061886396518107
+ham,"Dunno if you've seen, but the cafe where we used to study has shut down. Such a shame, the cake was great.",0,ham_D.jsonl,0.23110916631042988
+ham,"I will wait for you at the main entrance of the hospital. Take your time, there is no rush at all.",0,ham_D.jsonl,0.36195751337375914
+ham,"Everything's fine here, so don't worry. Having fun in the sun and the kids are tanned like berries.",0,ham_D.jsonl,0.25583165993827167
+ham,"Eh you free tomorrow? My cousin visiting so my mum wants to go for dim sum, you can join if you like.",0,ham_D.jsonl,0.3488422622494166
+ham,Can you ask Ah Boy whether the badminton shoes still for sale or not?,0,ham_D.jsonl,0.3156867623202582
+ham,"Aiyo why you so stubborn lah, just wear the jacket, it will rain later",0,ham_D.jsonl,0.22425928817583607
+ham,Eh the hall dinner got vegetarian option or not? My friend cannot eat meat,0,ham_D.jsonl,0.31919752240016147
+ham,"Dun lepak at home, come out play basketball lah",0,ham_D.jsonl,0.36160414438177724
+ham,Wah you cut your hair ah? Looks quite good leh,0,ham_D.jsonl,0.3903357495303085
+ham,"Cheers for the tip mate, I'll give it a go this evening x",0,ham_D.jsonl,0.3140307882258439
+ham,"Right, I'm leaving the office now, put the oven on for me please",0,ham_D.jsonl,0.4135593676195494
+ham,Mind if I crash on your sofa Friday night? Last train is a nightmare,0,ham_D.jsonl,0.32656501607834754
+ham,"Ta love, I'll see you at the school gates at three x",0,ham_D.jsonl,0.24839914200509958
+ham,"Cheers, I owe you one. Pint on Friday?",0,ham_D.jsonl,0.3139672155086344
+ham,"Dear Mr Fernandez, thank you for sending the lease. I will sign and return it by the weekend.",0,ham_D.jsonl,0.278630407258937
+ham,"Good morning Miss Lee, please let me know if the class will still go ahead given the weather.",0,ham_D.jsonl,0.31624149100113125
+ham,"Hello, I am calling on behalf of my father who cannot come to the phone. He will ring you back at lunchtime.",0,ham_D.jsonl,0.31031761937158014
+ham,"Hi Mr Brown, just confirming that I will collect the sofa from your house at four on Saturday.",0,ham_D.jsonl,0.3240495163182237
+ham,"Dear Teacher, my daughter has a cough today so she will stay home. She will bring a note on Monday.",0,ham_D.jsonl,0.35446030776525506
+ham,So sorry to hear you are in hospital. Sending lots of love and wishing you a speedy recovery x,0,ham_D.jsonl,0.31217572846426817
+ham,"Happy 21st birthday! Enjoy every moment, you've earned it. Cake is waiting at home for you.",0,ham_D.jsonl,0.3684073230168274
+ham,Our thoughts are with you and your family this week. Please let us know if there's anything we can do.,0,ham_D.jsonl,0.3881201204352919
+ham,"Good luck on your first day at the new job. You'll be fantastic, just be yourself.",0,ham_D.jsonl,0.27212950435021593
+ham,Today I went around three shops looking for a gift for Dad and ended up buying him the same shirt he already has. Typical me. I'll keep the receipt and swap it tomorrow before he notices.,0,ham_D.jsonl,0.290100690009463
+spam,WINNER!! Your mobile number has been picked in our weekly draw to receive a 750 pound cash prize. Call 09061234567 now. Claim code K88. Valid 12hrs only,1,spam_A.jsonl,0.39655631873622565
+spam,Txt LOVE to 82050 to meet local singles tonight! 150p/msg. 18+ only. Reply STOP to end,1,spam_A.jsonl,0.3724274583631874
+spam,URGENT! We tried to contact you re your holiday prize. Call 09066001122 NOW to claim a FREE week in Spain. Line cost 25p/min,1,spam_A.jsonl,0.32700756430965033
+spam,"Congratulations! You have won a brand new mobile phone. To collect, text PHONE to 87121. Only 1.50 per msg. T&Cs apply",1,spam_A.jsonl,0.3233997272736054
+spam,FREE ringtone! Text TUNE to 80088 now and get the hottest tone every week. 3 pounds per week. Txt STOP to cancel,1,spam_A.jsonl,0.35842897866359597
+spam,Your mobile contract is due for upgrade! Get a FREE camera phone + 500 mins. Call 08000930705 today. Ur eligible,1,spam_A.jsonl,0.4104017245556215
+spam,You are a lucky winner of 1000 pounds shopping vouchers! Ref 4471. Call 09050003344 to claim before midnight,1,spam_A.jsonl,0.33324067444594324
+spam,"Dear customer, you have been selected for a guaranteed 200 pound gift card. Text GIFT to 81234 to redeem. Opt out txt STOP",1,spam_A.jsonl,0.25144338556216916
+spam,Hot girls waiting 2 chat with u! Text CHAT to 85555. 18+ 1.50/msg. Reply STOP 2 stop,1,spam_A.jsonl,0.411451714743324
+spam,FINAL NOTICE: your prize of 5000 pounds is still unclaimed. Call 09063335566 immediately. Claims close 6pm Friday,1,spam_A.jsonl,0.2592479259903302
+spam,Win a weekend 4 two in Paris! Answer this question: What is the capital of France? Text ANSWER to 83600. Std rates apply,1,spam_A.jsonl,0.41656812069207
+spam,"Ur number has won 2 free cinema tickets! Txt MOVIE to 86688 to claim. Sent by Prizeline, 150p per text",1,spam_A.jsonl,0.2348426489705209
+spam,Are you single? Find ur perfect match today. Txt DATE to 84040 for just 1 pound per msg. Over 18s only,1,spam_A.jsonl,0.2466368941983811
+spam,ALERT: You have 2 unread voicemails from a secret admirer. Call 09058887766 to hear them. 60p/min,1,spam_A.jsonl,0.23390916692482364
+spam,Free entry into our 2 pound weekly competition! Just text WIN to 80182 to enter. 16+ T&Cs apply. Winners announced Monday,1,spam_A.jsonl,0.43259402232990285
+spam,Get ur 1st months ringtone sub FREE! Reply YES to 87077 now. After trial 4.50 per month. Txt STOP anytime,1,spam_A.jsonl,0.3148959809423092
+spam,CASH PRIZE!! Collect your 2500 pounds today. Phone 09099776655 and quote ref WIN77. Calls cost 1 pound/min,1,spam_A.jsonl,0.21000636530857825
+spam,Special offer: new handset with free text bundle for existing customers. Ring 0800 123 4455 to upgrade now,1,spam_A.jsonl,0.26613559356684086
+spam,You have been chosen to receive a FREE 3 night hotel break. Call 09064418822 before Sunday. Ref HB9,1,spam_A.jsonl,0.23937017281593445
+spam,This is the 2nd attempt to reach you. You have won a prize worth 800 pounds! Call 09055512345 now. 18+,1,spam_A.jsonl,0.3900748220827095
+spam,"Bored? Text FUN to 83338 and get a joke, quiz or horoscope daily. 1.50 per msg until you send STOP",1,spam_A.jsonl,0.1946841484374877
+spam,Lonely tonight? Call 09061112299 and chat live with sexy girls. 18+ 1.50/min. Calls from mobiles may cost more,1,spam_A.jsonl,0.22242796164554243
+spam,Congrats! 1 year free access to our video club. Text CLUB to 85233 to activate. 3 pounds/wk. STOP to opt out,1,spam_A.jsonl,0.29977462586931986
+spam,URGENT: your account has a pending credit of 450 pounds. Text CREDIT to 82277 to release funds today,1,spam_A.jsonl,0.3747733324880071
+spam,Tonights prize draw: you are in the final 10! Call 09070998877 to confirm ur entry. Cost 50p/min,1,spam_A.jsonl,0.22270619347740636
+spam,Want to win 10000 pounds? Enter our TV quiz now! Text QUIZ to 80999 and answer 3 easy questions. 1 pound per entry,1,spam_A.jsonl,0.31621350381792995
+spam,Dear subscriber your free minutes are about to expire. Reply TOPUP to 86600 for 100 bonus mins. Msg cost 1 pound,1,spam_A.jsonl,0.30219549389098904
+spam,FREE msg: you have won 100 free texts! Reply TEXTS to 87000 to claim. Offer ends tonight,1,spam_A.jsonl,0.37401857132928024
+spam,Your holiday voucher worth 500 pounds is waiting. Call 08712466655 to book. Must be over 21. Offer ends Friday,1,spam_A.jsonl,0.27556013228588905
+spam,SEXY singles in your area want to meet u. Text MEET to 85090. 150p/msg. Ur age must be 18+,1,spam_A.jsonl,0.3416123584022714
+spam,Guaranteed 1000 pound loan approved! No credit check. Text LOAN to 83110 now. Reply STOP to end msgs,1,spam_A.jsonl,0.24589221102422298
+spam,You have won a luxury cruise for 2! To claim call 09056677889 within 24 hrs. Quote CR12. Line costs 1.50/min,1,spam_A.jsonl,0.25933395264819215
+spam,"Hi, I am Candy, 22. Txt GIRL to 82888 and I will send u my pics 2nite! 1.50p per msg. 18+",1,spam_A.jsonl,0.19934644198366808
+spam,WINNER! As a valued network customer you have been selected to receive 900 pounds. To claim call 09061209876. Code S45,1,spam_A.jsonl,0.5428451630035891
+spam,Get a free tone every week with our Tone Club. Send CLUB to 80010. 3 pounds per week. Cancel anytime by txt STOP,1,spam_A.jsonl,0.3453021807385984
+spam,Last chance! Claim your free mp3 player. Text MP3 to 84100. Only 20 winners. 1.50 per msg,1,spam_A.jsonl,0.28652187200565254
+spam,Please call our customer service rep on 08001112233 urgently regarding your unclaimed 600 pound prize. Ref 3321,1,spam_A.jsonl,0.3354977165481791
+spam,FREE for 1st week! Daily football scores sent 2 ur phone. Text SCORE to 83390. Then 1 pound per day. STOP to cancel,1,spam_A.jsonl,0.2452785473406452
+spam,You are our 1000th caller! Win 2000 pounds cash. Ring 09063311990 now. Claim before 9pm tonight. 18+,1,spam_A.jsonl,0.21630525824076355
+spam,Text BINGO to 80777 now and get 5 free games on us! New players only. 1.50 per msg after. Opt out text STOP,1,spam_A.jsonl,0.30039608433480275
+spam,Your 3 month phone insurance offer ends today. Reply INSURE to 85750 for just 2 pound per week. Txt STOP to opt out,1,spam_A.jsonl,0.3142773744802861
+spam,Yo yo! Want 2 hear a naughty joke? Call 09058112233 now! Only 1.50 per min. 18+,1,spam_A.jsonl,0.22423104889441597
+spam,We are trying to contact you about a mis-sold claim. You may be due 3000 pounds. Text CLAIM to 82121. Free to reply,1,spam_A.jsonl,0.32639458107465696
+spam,Wow u r a winner! 400 pounds is yours. Dial 09066990011 and quote WINNER9. Calls 1.50/min. Max 7 mins,1,spam_A.jsonl,0.21426594671766416
+spam,ENTER our prize quiz to win a new laptop! Who wrote Hamlet? Text SHAKE to 81888. 1.50 per msg,1,spam_A.jsonl,0.20909127360712831
+spam,Congratulations ur mobile no. has been awarded 2 weeks free holiday. Call 09064400100 to claim. Only 30 left,1,spam_A.jsonl,0.319861186292051
+spam,Download unlimited wallpapers! Text WALL to 87500 for 3 pounds per week sub. Txt STOP to unsub,1,spam_A.jsonl,0.31676502391415096
+spam,Your personal horoscope is ready! Reply STAR to 83400 to read it now. 1 pound per msg. Reply STOP 2 cancel,1,spam_A.jsonl,0.2677371913815636
+spam,Free camera phone with every new 18 month contract! Call 0800 555 0199 or txt UPGRADE to 85999,1,spam_A.jsonl,0.25604597391987816
+spam,You have 1 new picture message from a hot girl. To view call 09061557788 now. Cost 1.50/min,1,spam_A.jsonl,0.24025389986921902
+spam,URGENT!!! 3rd and final attempt. Your 1500 pound prize expires tomorrow. Call 09057765544 asap,1,spam_A.jsonl,0.25603722249947547
+spam,Text NOW to 80345 and you could win 5000 pounds in tonights lucky draw. 1.50/msg. 18 or over,1,spam_A.jsonl,0.21662184048037236
+spam,Dating service: 5 new matches for u this week! Reply SEE to 82700 to view. 1 pound per msg. Stop? txt STOP,1,spam_A.jsonl,0.30374228504221823
+spam,FREE Valentines voucher worth 100 pounds. Just text LOVE2U to 84560. Offer valid till 14th. Std msg rates apply,1,spam_A.jsonl,0.24590409995613965
+spam,"Dear winner, a cash award of 3500 pounds has been placed on your number. Call 09061776655. Code 7788. Hurry!",1,spam_A.jsonl,0.2533547700550167
+spam,"Hey babe, get my naughty snaps by txt PIC to 85511. Just 1.50 each. U must be 18+",1,spam_A.jsonl,0.23149941805318322
+spam,Do u want 2 earn 200 pounds a day from home? Text JOB to 83050 for details. Cost 1 pound,1,spam_A.jsonl,0.30273631262419604
+spam,Your free ringtone is waiting 2 be collected. Simply text TONE to 80123. Next 3 tones only 3 pounds,1,spam_A.jsonl,0.4358171312327191
+spam,You have been specially selected to win 1 of 5 brand new TVs. Text TV to 87654 to enter. 1.50/msg,1,spam_A.jsonl,0.25820251571289793
+spam,Bonus alert! You have 500 free mins to use this month. To activate reply MINS to 86001. Free msg,1,spam_A.jsonl,0.26939544644062297
+spam,PRIZE NOTIFICATION: ur number was drawn 2nd in our monthly lotto. Claim 2000 pounds on 09067788990. Valid 48 hrs,1,spam_A.jsonl,0.28107558546889155
+spam,Join the VIP club for exclusive offers and free gifts. Text VIP to 82990. 2 pounds per week. Txt STOP to leave,1,spam_A.jsonl,0.3311414741378336
+spam,Last day to claim ur free pizza voucher! Text PIZZA to 85320 now. 1 pound per msg. Opt out reply STOP,1,spam_A.jsonl,0.4755507788832132
+spam,SMS quiz time! Which planet is closest to the sun? Reply with answer to 81122 to win 250 pounds. 1.50/msg,1,spam_A.jsonl,0.24047401612973177
+spam,Sorry we missed you. We have an important message about your prize. Call 08712300220 today. Ref 55,1,spam_A.jsonl,0.3199967690725875
+spam,Are u ready for fun? Chat with real girls now. Text CHAT to 84444 or ring 09050221100. 18+ only,1,spam_A.jsonl,0.28019227791146756
+spam,Free 5 pound top up when you text TOPUP to 83211! Limited offer for loyal customers. Reply STOP to end,1,spam_A.jsonl,0.26974860269712087
+spam,Awarded! You have been awarded a free weekend break 4 2. Call 09065443322 by 5pm. Calls cost 1.50/min,1,spam_A.jsonl,0.23519498427356764
+spam,Fancy a free holiday in Florida? Call us on 09060995511 and answer 3 simple questions. 18+ T&C apply,1,spam_A.jsonl,0.28088261543663806
+spam,Get the latest chart songs as full tracks! Text SONG to 87878. 4.50 per month. Cancel by txt STOP,1,spam_A.jsonl,0.20335994291185686
+spam,ur cash balance is 1250 pounds. To withdraw call 09061990044 now with code CASH8. Line open till 10pm,1,spam_A.jsonl,0.23263560742913147
+spam,You are entitled to a refund of 380 pounds. Text REFUND to 82020 to claim before the deadline. Free to reply,1,spam_A.jsonl,0.3653625337140911
+spam,"Come on, enter our competition! Text ENTER to 80808 to win a 600 pound holiday voucher. 1 pound per msg",1,spam_A.jsonl,0.24414327970676009
+spam,Join our text chat club! Meet friends near u. Send JOIN to 85800. 150p per message. Over 16s only,1,spam_A.jsonl,0.24816443704367494
+spam,HOT HOT HOT! Win a sports car 2nite. Text CAR to 81900. Only 1.50 per entry. Winners notified by sms,1,spam_A.jsonl,0.19308202415412432
+spam,Did u know you could save 50 percent on your mobile bill? Call 0800 777 0123 free now and switch today,1,spam_A.jsonl,0.2767531844891311
+spam,Your mobile has won the monthly jackpot of 5000 pounds! To receive call 09067712345. Use code J55. 50p/min,1,spam_A.jsonl,0.23615598894093362
+spam,Free to enter: win 1000 pounds in our Christmas draw. Text XMAS to 80440. T&Cs apply. Msgs cost 1 pound,1,spam_A.jsonl,0.2968438843795548
+spam,Spoil yourself! Free 20 pound gift voucher for u. Text SPOIL to 84321 to claim. Reply STOP to opt out,1,spam_A.jsonl,0.3337516481134503
+spam,Text FIT to 83600 and get a diet and fitness tip daily for 1 pound a day. Cancel anytime with STOP,1,spam_A.jsonl,0.24679007797907151
+spam,We have a surprise for you! Call 09064455667 to find out what u won. Cost 1.50 per min. 18+,1,spam_A.jsonl,0.2609257648689553
+spam,Immediate cash advance of up to 500 pounds paid in 1 hr. Text CASH to 85200. T&Cs apply. Opt out txt STOP,1,spam_A.jsonl,0.22163933707763953
+spam,Flirty chat 2 u! Just text FLIRT to 81666 and start chatting. 1.50 per msg. Must be 18+,1,spam_A.jsonl,0.3351195582824693
+spam,CONGRATULATIONS! You are today's lucky winner. Call 09063001122 to claim 1 of 3 mystery prizes. Ref M2,1,spam_A.jsonl,0.2783657470650621
+spam,Subscribe to Joke Of The Day. Text LOL to 87321. 1 pound per week. Reply STOP to unsubscribe,1,spam_A.jsonl,0.5342806294515288
+spam,Our records show you are owed compensation. Call 0800 222 0147 for a free check. Open 9-9,1,spam_A.jsonl,0.2845732376562904
+spam,Friendly reminder: your 500 pound prize voucher expires in 24hrs. Call 09050887766 to redeem. Ref V66,1,spam_A.jsonl,0.2280269929195805
+spam,Your number has been entered in our Mega draw. To confirm entry text YES to 80600. 1.50 per msg,1,spam_A.jsonl,0.23976512000460293
+spam,Free camera phone offer ends Sunday! Ring 08001239944 and quote CAM10 to get yours. Ur contract is eligible,1,spam_A.jsonl,0.21840183356605888
+spam,Break the monotony! 10 free ringtones when you text FREE10 to 84111. Then 3 pounds per week. STOP to cancel,1,spam_A.jsonl,0.2923902906312692
+spam,Singles night! Text PARTY to 85100 to get a free entry and meet new people. 18+ 1 pound per msg,1,spam_A.jsonl,0.2677214375515013
+spam,You have won 2 tickets to a major concert. Text GIG to 82450 to claim ur seats. Valid today only. 1.50/msg,1,spam_A.jsonl,0.23400759929736
+spam,This is not a joke! You really have won 1000 pounds. Call 09058223344 and quote JOKE1 to collect,1,spam_A.jsonl,0.19258191750016362
+spam,New voicemail! Call 09061223399 to hear message from ur secret crush. Cost 1 pound per min,1,spam_A.jsonl,0.25805546594920703
+spam,Win up to 20000 pounds in our scratch card game! Text SCRATCH to 81234. 2 pounds per play. 18+,1,spam_A.jsonl,0.3561579070103404
+spam,BREAKING: free 100 texts for the first 500 people. Text FIRST to 83099 now! Reply STOP to opt out,1,spam_A.jsonl,0.2800030352273873
+spam,"Hello, you have been pre-approved for a platinum credit card. Text CARD to 86010 or call 0800 345 6677",1,spam_A.jsonl,0.21265516947522906
+spam,Please hold on a sec... Your 3000 pound prize is ready! Dial 09067665544 now. Code HOLD3. 18+,1,spam_A.jsonl,0.22203247191395606
+spam,Get 20 free pictures of celebs. Text PICS to 85123 now. 3 pounds per week. Txt STOP to opt out,1,spam_A.jsonl,0.2568604704973657
+spam,You have 10 mins left to claim ur 700 pound shopping spree! Call 09056112211 now. Ref SP7,1,spam_A.jsonl,0.24348711936245426
+spam,Good news! You are through to round 2 of our quiz. Text NEXT to 82880 for the next question. 1 pound/msg,1,spam_A.jsonl,0.23014724542258824
+spam,Looking for love? Join now and get 3 days free. Text LOVE to 84900. Then 3 pounds a week. Opt out STOP,1,spam_A.jsonl,0.2788740683216876
+spam,Pls call 09061998877 urgent. We have been trying to reach you about your 1200 pound cash win. Closes 8pm,1,spam_A.jsonl,0.2526831917638155
+spam,Own a mobile? Win a trip to New York! Text NY to 83800 and answer one simple question. 1.50 per msg,1,spam_A.jsonl,0.3728672164110367
+spam,GET FREE CREDIT! Reply YES to 85050 to receive 5 pounds of free credit on ur phone. Terms apply,1,spam_A.jsonl,0.3446544137946945
+spam,Free tickets 2 the big match! Be one of the first 50 to text MATCH to 84701. 1.50 per msg. 16+,1,spam_A.jsonl,0.22844070962534846
+spam,You have a secret admirer! To find out who call 09066443322 now. Calls cost 1.50 per min. 18+,1,spam_A.jsonl,0.34038505815763176
+spam,"Dear member, ur subscription is about to renew at 4.50 per month. Text STOP 2 80511 to cancel or ignore to continue",1,spam_A.jsonl,0.2666082418916268
+spam,New games for ur phone! Text GAME to 87099 to download 3 for free. Then 3 pounds per week. STOP to end,1,spam_A.jsonl,0.29147363327577264
+spam,Tonights jackpot is 5000 pounds! Text JACK to 80222 for a chance to win. Only 1 pound per entry. Over 18s,1,spam_A.jsonl,0.19687121300925212
+spam,Final reminder! Your free holiday is booked. Call 09064661199 and confirm within 12 hrs or lose it. 25p/min,1,spam_A.jsonl,0.26599372890033396
+spam,I bet u cant answer this quiz! Win 150 pounds. Text BET to 82322. 1.50 per msg. T&Cs apply,1,spam_A.jsonl,0.23041931077058284
+spam,Welcome to the Hot Chat Club! Reply HELP for info or STOP to cancel. 1.50 per msg received. 18+,1,spam_A.jsonl,0.31775842396471643
+spam,Your phone has been selected for a free 12 month line rental offer. Call 0800 876 5432 before it ends,1,spam_A.jsonl,0.2834908078745688
+spam,"Valued customer, claim your free 50 pound petrol voucher today. Text FUEL to 85666. One per household",1,spam_A.jsonl,0.243138878171637
+spam,Meet hot local girls 2nite! Reply GIRLS to 83700 to get started. 150p/msg. U must be over 18,1,spam_A.jsonl,0.26651571542732794
+spam,WIN WIN WIN! 1 million pounds up for grabs. Text MILLION to 87777 now. 2 pounds per entry. Good luck,1,spam_A.jsonl,0.1995158089702874
+spam,You have been randomly selected for a customer survey. Complete it and win 250 pounds. Text SURVEY to 81100,1,spam_A.jsonl,0.31359177111470243
+spam,Reply with the word VOTE to 85900 to vote for ur favourite and win a prize. 1 pound per vote. Max 5 votes,1,spam_A.jsonl,0.39931801487666785
+spam,Free entry to our Easter draw. Text EGG to 80606 and win a hamper worth 300 pounds. Std charges apply,1,spam_A.jsonl,0.25934211709925703
+spam,Your free trial of Premium Alerts ends tomorrow. Reply KEEP to 86222 to continue at 2 pounds per week. STOP 2 end,1,spam_A.jsonl,0.2528498432706738
+spam,Call 09050776655 for ur chance to speak to a sexy lady. 1.50/min. 18+ Calls recorded,1,spam_A.jsonl,0.22984936189707694
+spam,Cheap calls abroad! Only 2p per min to India. Text CALL to 83555 to register free. Opt out reply STOP,1,spam_A.jsonl,0.35877937200384413
+spam,Hurry! Only 20 handsets left. Get a free upgrade on ur contract. Call 08000112200 or text UPG to 82444,1,spam_A.jsonl,0.22773995923222398
+spam,You have won a 100 pound shopping voucher in our monthly prize draw. Text VOUCHER to 85700 to claim,1,spam_A.jsonl,0.3062084732703689
+spam,UR LUCKY DAY! A mystery gift is waiting for u. Text GIFT to 81800. Costs 1.50. Ends midnight!,1,spam_A.jsonl,0.26942562229814104
+spam,We have tried to deliver ur prize 3 times. Call 09061445566 to arrange delivery. Code DEL4. Cost 1 pound/min,1,spam_A.jsonl,0.3385012408677646
+spam,Get ur daily dose of gossip! Txt GOSS to 87456. 1 pound per day. Reply STOP to cancel,1,spam_A.jsonl,0.19914756706028902
+spam,New season holiday deals from 99 pounds. Ring free on 0800 111 2468 or text SUN to 83020 for a brochure,1,spam_A.jsonl,0.1851796163428375
+spam,Good evening! You are the winner of tonights bonus ball. 1500 pounds to collect. Call 09068899001 today,1,spam_A.jsonl,0.329855127449665
+spam,PLEASE RESPOND: Your free mobile bonus is expiring. Text BONUS to 84040 to keep it. Reply STOP to opt out,1,spam_A.jsonl,0.24323676217790138
+spam,I am waiting 4 u in my room babe. Call 09066221133 now. 1.50 per min. 18+ only,1,spam_A.jsonl,0.23600740414076157
+spam,Congrats on being today's winner of a 250 pound spending spree. Reply SPREE to 80980. 1 pound per msg,1,spam_A.jsonl,0.2104014784287209
+spam,SIM CARD UPGRADE! Get double data and free calls this month. Reply UP to 85001. Free for existing users,1,spam_A.jsonl,0.2364755133407192
+spam,Guess the celebrity and win 500 pounds! Text GUESS to 82500. 1.50 per msg. Closing date 30th. 16+,1,spam_A.jsonl,0.2526609790724393
+spam,Win a night out on us! Text NIGHT to 81455 now to enter. 1 pound per entry. Winners get call 2mrw,1,spam_A.jsonl,0.31903612710367946
+spam,Your account is in credit! You are owed 95 pounds. Call 0800 444 7788 and quote OWED5 to collect,1,spam_A.jsonl,0.2619828098152478
+spam,FREE: 3 months of music downloads when u sign up today. Text MUSIC to 84950. Then 3.50 per week,1,spam_A.jsonl,0.27988610981822815
+spam,Special Valentines offer! Win a romantic dinner 4 2. Text ROSE to 83131. 1.50 per msg. Over 18s,1,spam_A.jsonl,0.2510904488236715
+spam,You qualify for a free 10 pound top up. Text FREE10 to 86500 within 1 hr. Std msg rates apply,1,spam_A.jsonl,0.2749554811345101
+spam,Ur free ringtone expires in 2 hrs! Reply COLLECT to 80333 now to get it. Then 3 pounds a week,1,spam_A.jsonl,0.2894881764741962
+spam,Bid now for a brand new TV from just 1 pence! Text BID to 85400. Cost 50p per bid. Ends 9pm,1,spam_A.jsonl,0.43200648528522123
+spam,"Hi sexy, wanna chat? Text HI to 82468 for steamy conversations all night. 1.50/msg. 18+",1,spam_A.jsonl,0.2830493892450183
+spam,Attention! Your mobile has been picked to win 1 of 10 holidays. Call 09063556677 to find out more. 18+,1,spam_A.jsonl,0.22657302233482401
+spam,Lottery result: your ticket 4455 has won 8000 pounds. Contact the claims dept on 09067334455 immediately,1,spam_A.jsonl,0.2119227597209883
+spam,Do u want 2 know what ur ex is doing? Text EX to 84322. 1.50 per msg. Over 18s only,1,spam_A.jsonl,0.27654817464710385
+spam,Sign up now for free weekly lotto numbers! Text LUCKY to 87098. 1 pound per week. Txt STOP to cancel,1,spam_A.jsonl,0.23650442972704697
+spam,One last chance! Respond YES to 83212 to be entered into the 10000 pound draw. 1.50/msg,1,spam_A.jsonl,0.21886413588389908
+spam,Fancy a new phone? Pick any handset for free with a 24 month plan. Call 08001230099 now or text PHONE to 84777,1,spam_A.jsonl,0.3370395248578314
+spam,Your TXT club membership has been confirmed. 2 pounds per week. To cancel send STOP to 80700,1,spam_A.jsonl,0.3119325780789957
+spam,Collect ur 300 pound prize today. Go to the office or call 09066880022 for details. ID needed. Ref C300,1,spam_A.jsonl,0.24790279371456078
+spam,Ur holiday is waiting! Winner of a 7 night stay in Tenerife. Ring 09061559900. Cost 1.50 per min. 18+,1,spam_A.jsonl,0.23693848397019251
+spam,Are u 18+? Then download naughty pics right now. Text NAUGHTY to 85850. 3 pounds per wk,1,spam_A.jsonl,0.3906053998171743
+spam,Weekend special: win 750 pounds cash. Reply CASH to 81235 before Sunday. 1 pound per msg,1,spam_A.jsonl,0.2550172247408974
+spam,CUSTOMER NOTICE: You have unclaimed rewards worth 1000 pounds. Call 09056774433 and quote REW1,1,spam_A.jsonl,0.24781274431527692
+spam,You could be our next 5000 pound winner! Text WINNER to 80346 now. Std rates and T&Cs apply. 16+,1,spam_A.jsonl,0.239661836108824
+spam,Hey u! Fancy a date this week? Text DATE to 85321 for 5 free matches. After that 1 pound per msg,1,spam_A.jsonl,0.2949481639905948
+spam,Join Text Dating. First 3 msgs free. Reply FREE to 82299. Then 1.50 per msg. Reply STOP to end,1,spam_A.jsonl,0.3682570881878451
+spam,Get paid to answer texts! Earn up to 50 pounds a week. Text EARN to 86322 for more info. 1 pound per msg,1,spam_A.jsonl,0.29853060384494995
+spam,Your entry into the Grand Prize Draw is confirmed. Reply Y to 83999 to be eligible for 20000 pounds,1,spam_A.jsonl,0.2775561567126234
+spam,Free live football updates on ur phone! Text GOAL to 84650. 1 pound per day. STOP to opt out,1,spam_A.jsonl,0.28197082448165817
+spam,WARNING: ur free minutes will expire today. Call 0800 999 0033 to extend them. No charge,1,spam_A.jsonl,0.22179246368196565
+spam,"Hi, you have won a free camera. Reply SNAP to 81199 to confirm ur address and receive it in 3 days",1,spam_A.jsonl,0.2358782385416405
+spam,"Dear user, 2 free movie tickets are reserved in your name. Collect by texting FILM to 85454. 1.50/msg",1,spam_A.jsonl,0.24198463336035686
+spam,Win 1 of 100 mobile phones! Text PHONES to 80290 now. Over 18s only. Closing date 28th. 1.50 per msg,1,spam_A.jsonl,0.30328418000097157
+spam,"URGENT, ur loan offer of 2000 pounds is waiting. Text YES to 87300 to accept. Opt out txt STOP",1,spam_A.jsonl,0.2826594881614473
+spam,Be the first to hear chart hits live. Dial 09050665544 now. 1 pound per min. Ask the bill payer,1,spam_A.jsonl,0.20724893154175794
+spam,Great news! A holiday for 2 has been reserved for you. Text HOLS to 83200 and confirm. 1.50 per msg,1,spam_A.jsonl,0.22306737126086662
+spam,Your friend has sent you a flirty message. To read it text READ to 84101. 1.50 per msg. 18+,1,spam_A.jsonl,0.29374887823803375
+spam,Our system shows ur number was picked for a 600 pound reward. Call 09061220033 within 2 hrs. Ref R600,1,spam_A.jsonl,0.2895268019346394
+spam,Free trial: Get 7 days of daily love tips. Reply LOVE to 85620 now. Then 2 pounds per week,1,spam_A.jsonl,0.20823432681768822
+spam,Looking for hot action? Call now on 09050221177 and talk dirty with me. 1.50/min. Over 18s,1,spam_A.jsonl,0.26817869923870225
+spam,SMS contest! Name 3 UK cities and win a cash prize. Text CITIES to 82601. 1.50/msg. Winners called,1,spam_A.jsonl,0.20072821562097465
+spam,Congratulations ur number has been chosen to receive a 2 pound free credit. Text OK to 81700 to claim,1,spam_A.jsonl,0.3119836913824806
+spam,FREE game pack for ur mobile! Reply PLAY to 84808 and get 5 top games. Then 3 pounds per week,1,spam_A.jsonl,0.3360769208178898
+spam,You are invited to a VIP prize party. Text PARTY to 80450 to book ur place. Free entry for first 50,1,spam_A.jsonl,0.24077172016355014
+spam,"Dear customer, we are offering 100 percent free insurance on ur mobile. Call 0800 313 9988 to activate",1,spam_A.jsonl,0.2820323097546294
+spam,Tell us ur favourite song and win 200 pounds. Text SONG to 85353. 1 pound per msg. Ends Friday,1,spam_A.jsonl,0.29034624598479747
+spam,"Hurry, claim ur cash prize of 1800 pounds before it is gone! Call 09065440011. Ref H18. 18+",1,spam_A.jsonl,0.2286182808061068
+spam,Pick a number between 1 and 10 and win a holiday! Text NUMBER to 83808. 1.50 per entry,1,spam_A.jsonl,0.40650958351620425
+spam,Your handset is out of date! Upgrade free today. Call 08000345566 and quote NEW2U for ur free phone,1,spam_A.jsonl,0.2823365789707832
+spam,XXX hot pics sent straight 2 ur phone. Text XXX to 86969. 3 pounds per week. 18+. Txt STOP to end,1,spam_A.jsonl,0.4516558363972311
+spam,Prize alert from Mobile Rewards: you have been awarded 1000 bonus points. Call 09057887766 to cash them in,1,spam_A.jsonl,0.3815173183247783
+spam,Chat to someone new today! Text MEET to 82255 for 1 free msg. After that 1.50 per msg. 18+,1,spam_A.jsonl,0.2892115384659014
+spam,LAST CALL for the Summer Draw! Text SUMMER to 80919 to enter. Win 4000 pounds. Std msg rates apply,1,spam_A.jsonl,0.288167917618652
+spam,Your lucky number 77 has won a 900 pound shopping spree! Call 09062110022 to claim. Valid till 8pm. 1.50/min,1,spam_A.jsonl,0.21778528507236145
+spam,Get free voice chat with local ladies for 10 mins. Call 09050113355 now. Then 1 pound per min. 18+,1,spam_A.jsonl,0.2024969294063657
+spam,You have been picked for our prize wheel! Text SPIN to 81357 to win up to 3000 pounds. 1.50 per spin,1,spam_A.jsonl,0.25140988429143807
+spam,Free ringtone offer for ur handset. Text POLY to 80567 to get 4 tones. 3 pounds per week. Txt STOP to cancel,1,spam_A.jsonl,0.3793527772682234
+spam,IMPORTANT: your mobile credit bonus of 15 pounds is ready. Reply CLAIM to 86113 within 2 hrs. Std rates apply,1,spam_A.jsonl,0.24733576560109774
+spam,Win a family holiday to Disney style park! Text FAM to 84488. Answer 1 easy question. 1.50 per msg. 18+,1,spam_A.jsonl,0.3226900294569017
+spam,"Hello gorgeous, want to see what I am wearing? Text SEE to 85277. 1.50 per msg. Strictly 18+",1,spam_A.jsonl,0.3012038756778047
+spam,Our telephone survey selected u for a free 100 pound voucher. Call 09063442211 now. Ref SV1. 25p/min,1,spam_A.jsonl,0.21215713182529145
+spam,Congrats! You are in the draw to win 1 of 3 new laptops. To confirm text LAPTOP to 82616. 1 pound per msg,1,spam_A.jsonl,0.3379050161665843
+spam,Never miss a goal! Latest scores to ur mobile for 2 pounds per week. Text GOALS to 87421. STOP to end,1,spam_A.jsonl,0.29684213948896404
+spam,Mobile bill too high? Switch now and get 3 months free calls. Ring 0800 654 3210 or text SWITCH to 83677,1,spam_A.jsonl,0.2805842211335566
+spam,Your prize claim is about to expire! Call 09067223344 within the hour. Code EXP2. Calls cost 1.50 per min,1,spam_A.jsonl,0.21012418092388185
+spam,Free 2 enter weekend lotto! Text LOTTO to 80412 to get ur numbers. Cost 1 pound. 16+ Opt out txt STOP,1,spam_A.jsonl,0.2411093282060158
+spam,Tired of being alone? Call our friendship line on 09050334455. Chat to real people. 1 pound per min. 18+,1,spam_A.jsonl,0.22056652854697897
+spam,Bonus draw winner: ur phone number has won 6000 pounds! Phone 09061776600 now and quote BD6. Hurry,1,spam_A.jsonl,0.3240708649720703

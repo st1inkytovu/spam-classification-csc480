@@ -1,0 +1,5 @@
+label,text,max_sim_real,nearest_split
+ham,Ok,1.0000000000000002,train
+ham,No prob,0.8839706488902692,test
+ham,Wat u doing?,0.9305084300054677,train
+ham,Yup yup,1.0,train

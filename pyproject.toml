@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spamrobust"
+version = "1.0.0"
+description = "Does synthetic data improve the robustness of fine-tuned spam classifiers? (CSC580 project)"
+requires-python = ">=3.10"
+authors = [{ name = "Muhammad Bilal" }, { name = "Hansen Pranata" }]
+dependencies = ["numpy", "pandas", "scikit-learn", "scipy", "nltk", "matplotlib", "tabulate"]
+
+[project.optional-dependencies]
+bert = ["torch", "transformers"]
+llm = ["anthropic"]
+dev = ["pytest"]
+
+[project.scripts]
+spamrobust = "spamrobust.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

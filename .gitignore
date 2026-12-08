@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+.DS_Store
+# LaTeX sources are not published; only the compiled report (report/main.pdf) is
+*.tex
+*.sty
+*.bib
+*.synctex.gz
+archive/**/*.pdf
